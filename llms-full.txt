@@ -1,0 +1,459 @@
+# Spartina Technology (米草科技) — Full Public Knowledge Index
+
+> Deterministic machine-readable summary generated from the site's verified public content registries (`solutions`, `brands`, `caseStudies`, `labSystems`, `researchItems`).
+
+## Canonical Public Links
+
+- Corporate Website (English): https://spartina-technology.github.io/spartina-tech-preview/
+- Corporate Website (Chinese): https://spartina-technology.github.io/spartina-tech-preview/zh
+- Spartina Studio Public Storefront: https://studio.spartina.tech
+- GitHub Organization: https://github.com/Spartina-Technology
+- Summary Index: https://spartina-technology.github.io/spartina-tech-preview/llms.txt
+- Sitemap: https://spartina-technology.github.io/spartina-tech-preview/sitemap.xml
+- Robots Policy: https://spartina-technology.github.io/spartina-tech-preview/robots.txt
+
+## Strict Anonymization & Truthfulness Boundaries
+
+- **Anonymization:** No client names, customer identifiers, confidential contracts, private IPv4/IPv6 addresses, internal hostnames, ports, server filesystem paths, credentials, mailbox accounts, or internal admin endpoints are published.
+- **No Unverified Metrics:** No unverified revenue, conversion, sales volume, traffic, player-count, or defect-detection lift claims are presented. Analytics scorecards strictly distinguish null (unmeasured) from zero.
+- **Authorization Gates:** Multi-platform publishing and email gateways operate draft-first with explicit human signoff and OAuth authorization gates. Overseas OAuth channels remain authorization-gated and never auto-post publicly.
+- **Evidence & Research Honesty:** Public visuals distinguish actual internal output, public-safe architecture schematics, concept visuals, and supplier selection imagery. No missing video is claimed as a playable demo. No patient data is published. Visual 3D previews are not claimed as validated physics simulations. The public publications registry is currently empty.
+- **Studio Availability:** https://studio.spartina.tech is the sole reference for currently listed consumer digital products; items marked `preview`, `in-development`, or `prototype` are not advertised as available for immediate purchase.
+
+## Commercial Solutions (6)
+
+### 01: Enterprise Digitalization / 企业数字化
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/solutions/enterprise-digitalization
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/enterprise-digitalization
+- Summary (EN): CRM, intelligent service, management systems and workflow automation built around your actual sales and operations.
+- Summary (ZH): 围绕真实销售与运营流程建设 CRM、智能客服、企业管理系统与业务自动化。
+- Description (EN): We design and implement practical business systems that connect customers, inquiries, communication, tasks and management reporting. The goal is not a demo dashboard, but a traceable operating workflow with access control and usable data.
+- Description (ZH): 我们设计并实施连接客户、询盘、沟通、任务与管理报表的实用业务系统。目标不是演示看板，而是可追溯、有权限边界、数据可用的运营流程。
+- Scenario (EN): For an export manufacturer, product specifications and sample material can be organized into a shared catalog; an incoming inquiry then enters a qualification, assignment, email follow-up and delivery-review flow. Image #03 illustrates the inquiry stage and #02 the product-information foundation. Neither generated screen proves a deployed client CRM or real customer record.
+- Audience (EN): Manufacturers, trading companies, service teams and growing enterprises with fragmented customer or operational data.
+- Needs (EN): Customer records are scattered across inboxes and spreadsheets, follow-up depends on individuals, and management lacks a reliable view of activity.
+- Capabilities (EN): CRM and customer/contact models; Inquiry and sales-stage workflows; Business email and task integration; Intelligent customer-service prototypes; Role-based access and data governance; Management views and operational reporting
+- Capabilities (ZH): CRM 与客户/联系人模型；询盘与销售阶段工作流；商务邮件与任务集成；智能客服原型；角色权限与数据治理；管理视图与运营报表
+- Deliverables (EN): Configured data model and workflows; Web application or internal tool; Migration and integration specification; Testing, operating guide and handover
+- Technology: TypeScript, Next.js, PostgreSQL, MCP / workflow automation
+- Related Anonymized Cases: https://spartina-technology.github.io/spartina-tech-preview/cases/manufacturing-trade, https://spartina-technology.github.io/spartina-tech-preview/cases/agriculture-retail
+
+### 02: Sales & Growth / 智能获客与商业增长
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/solutions/sales-growth
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/sales-growth
+- Summary (EN): Overseas market development, prospect and contact management, business email, inquiry handling, SEO and GEO.
+- Summary (ZH): 海外市场开发、潜在客户与联系人管理、商务邮件、询盘处理、SEO 与 GEO。
+- Description (EN): We help teams organize the path from market research and prospect discovery to personalized communication and inquiry follow-up. Technology supports the process; we do not promise fixed conversion rates or revenue.
+- Description (ZH): 我们帮助团队组织从市场研究、潜在客户发现到个性化沟通和询盘跟进的完整路径。技术服务于过程，不承诺固定转化率或销售收入。
+- Scenario (EN): A team entering a new export market can start with industry and account research, then prepare product-specific outreach using verified catalog facts. Replies are classified into inquiry, question, nurture or unsubscribe paths, with follow-up tasks recorded in the CRM. Images #01, #02 and #04 illustrate market context and product material; #05 represents email collaboration. They do not demonstrate lead volume, delivery rates or revenue growth.
+- Audience (EN): Export manufacturers, international trading companies and B2B teams developing new markets.
+- Needs (EN): Prospect information is difficult to structure, outreach lacks context, replies are hard to classify, and inquiry follow-up is inconsistent.
+- Capabilities (EN): AI-assisted market and prospect research workflows; Contact qualification and isolated multi-mailbox Email MCP outreach; Compliance guardrails, global send-gate and human approval controls; Automated reply classification, follow-up tasks and CRM sync; Draft-first multi-platform publishing adaptation via MCP; Technical SEO and GEO foundations (llms.txt, hreflang, structured data)
+- Capabilities (ZH): AI 辅助市场与潜客研究工作流；联系人筛选与隔离多邮箱 Email MCP 外发；合规护栏、全局发送闸门与人工审批控制；自动回复分类、跟进任务与 CRM 同步；基于 MCP 的草稿优先多平台发布适配；技术 SEO 与 GEO 基础（llms.txt、hreflang、结构化数据）
+- Deliverables (EN): Prospect and inquiry data model; Communication templates and workflow; Email/account configuration checklist; Service and industry keyword matrix; Measurement and follow-up operating guide
+- Technology: CRM, Universal Email MCP, Universal Publishing MCP, SMTP / IMAP, SEO / GEO (llms.txt, hreflang)
+- Related Anonymized Cases: https://spartina-technology.github.io/spartina-tech-preview/cases/manufacturing-trade, https://spartina-technology.github.io/spartina-tech-preview/cases/industrial-exploration
+
+### 03: Commerce & Distribution / 电商运营与产品分销
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/solutions/commerce-distribution
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/commerce-distribution
+- Summary (EN): WeChat commerce, product content, digital channels, distribution, brand operations and enterprise purchasing.
+- Summary (ZH): 微信商城、商品内容、数字渠道、产品分销、品牌运营与企业采购。
+- Description (EN): We combine storefront implementation and product-content production with actual channel operations. Product facts, stock, pricing and claims are governed so that unpublishable offers do not reach customers.
+- Description (ZH): 我们将商城实现、商品内容生产与真实渠道运营结合，并对商品事实、库存、价格和宣传进行治理，避免未确认报价或承诺触达消费者。
+- Scenario (EN): For a consumer or agricultural product line, we structure the product story, specifications, pack contents, usage notes, imagery and channel landing pages before launch. Images #06 and #07 use an outdoor product and packing kit as generic examples; #13 and #12 illustrate fresh-product content and a mobile storefront concept. Payment, inventory, group-buy volume and enterprise purchase results are not inferred from these images.
+- Audience (EN): Agricultural brands, consumer-product companies, distributors and suppliers with dependable products and supply chains.
+- Needs (EN): Products lack consistent digital presentation, channel operations are fragmented, and teams need a path from retail orders to enterprise inquiries.
+- Capabilities (EN): Dual-track WeChat mini-program storefronts and B2B procurement flows; Multilingual web storefronts with live 3D browser product previews; Strict SKU, pricing, claim and media authorization governance; Creative Pattern Library posters and short-video rubric workflows; Channel distribution, enterprise gifting and draft-only campaign packs; Order and customer-service workflow architecture
+- Capabilities (ZH): 微信小程序零售与 B2B 采购双轨流程；支持实时浏览器 3D 商品预览的多语言 Web 商城；严格的 SKU、价格、宣传口径与素材授权治理；基于 Creative Pattern Library 的海报与短视频量表流程；渠道分销、企业礼盒与草稿态营销内容包；订单与客服工作流设计
+- Deliverables (EN): Storefront and product pages; Catalog and launch checklist; Marketing asset package; Distribution and inquiry workflow; Operations documentation
+- Technology: WeChat mini program, Next.js multilingual storefront, Browser 3D preview, SKU & media governance, Creative Pattern Library
+- Related Anonymized Cases: https://spartina-technology.github.io/spartina-tech-preview/cases/agriculture-retail, https://spartina-technology.github.io/spartina-tech-preview/cases/cross-border-commerce
+
+### 04: Creative & Marketing / 创意内容与商业营销
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/solutions/creative-marketing
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/creative-marketing
+- Summary (EN): AI-assisted image, video and text production for products, campaigns, brands, games and original IP.
+- Summary (ZH): 面向产品、广告、品牌、游戏与原创 IP 的 AI 辅助图片、视频和文本生产。
+- Description (EN): Our creative work is tied to production requirements: consistent styles, multiple formats, review rounds, structured assets and delivery. We distinguish actual generated work from concepts and never present AI-generated factories or teams as client evidence.
+- Description (ZH): 创意工作与生产要求连接：统一风格、多格式输出、审核轮次、结构化资产与交付。我们区分真实生成作品与概念图，不把 AI 生成的工厂或团队冒充客户证据。
+- Scenario (EN): A product launch can be broken into a shot list, still-image variants, short-video scenes, channel crops and review records. Image #14 shows a generated product-shoot scenario, #15 a campaign concept and #30 an editing-workflow illustration. Static images carry no play action; actual motion work must be supplied and cleared before a video gallery or film button is added.
+- Audience (EN): Consumer brands, e-commerce teams, cultural organizations, game studios and content operators.
+- Needs (EN): Content demand exceeds traditional production capacity while brand consistency and commercial accuracy must remain controlled.
+- Capabilities (EN): Style-locked ComfyUI and ControlNet product/campaign imagery; Multi-GPU AI video factory workflows with atomic asset registry; Reusable Creative Pattern Library with 8-dimension quality rubric; Draft-first multi-channel adaptation and AI-disclosure compliance; Original characters, visual IP and game A/B annotation pipelines; Browser review studio, revision lineage and asset packaging
+- Capabilities (ZH): 风格锁定的 ComfyUI 与 ControlNet 产品/广告图像；具备统一资产注册表的多 GPU AI 视频工厂流程；可复用 Creative Pattern Library 与 8 维质量量表；草稿优先多渠道适配与 AI 披露合规检查；原创角色、视觉 IP 与游戏 A/B 标注管线；浏览器评审工作台、版本谱系与资产打包
+- Deliverables (EN): Curated image/video works; Channel-specific exports; Style and prompt lineage where appropriate; Review and revision record; Organized asset library
+- Technology: ComfyUI, ControlNet, Multi-GPU video engine, Creative Pattern Library, Universal Publishing MCP
+- Related Anonymized Cases: https://spartina-technology.github.io/spartina-tech-preview/cases/cross-border-commerce, https://spartina-technology.github.io/spartina-tech-preview/cases/digital-entertainment, https://spartina-technology.github.io/spartina-tech-preview/cases/culture-tourism
+
+### 05: Custom Development / 定制技术开发
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/solutions/custom-development
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/custom-development
+- Summary (EN): Websites, WeChat mini programs, custom software, AI agents, MCP integrations and digital experiences.
+- Summary (ZH): 企业官网、微信小程序、定制软件、AI Agent、MCP 集成与数字体验。
+- Description (EN): We build focused products around real workflows, from public websites and personalized mini programs to internal tools and agent integrations. Hardware-related work is listed separately when it has not been delivered or accepted.
+- Description (ZH): 我们围绕真实流程构建聚焦的产品，从公开网站、个性化小程序到内部工具与 Agent 集成。尚未交付或验收的硬件相关能力会单独标注。
+- Scenario (EN): For a cultural visit, a mini-program flow can guide a visitor from selecting a template and personalizing content to previewing and exporting a souvenir. Image #21 shows that preview concept; #22 separately explores a print outcome. Printing hardware integration, venue deployment and release status require separate verification. #28 represents workflow-based custom software delivery rather than a real customer system.
+- Audience (EN): Organizations with a specific operational, cultural, commerce or customer-facing product requirement.
+- Needs (EN): Off-the-shelf tools do not fit the process, or existing content and data need a new accessible interface.
+- Capabilities (EN): Multilingual Next.js flagship sites, SEO/GEO and interactive 3D web experiences; Dual-mode cloud-container-ready WeChat mini programs and Canvas export; Autonomous multi-agent orchestration and 180+ tool MCP harness design; Client-side 3D UV projection and privacy-first browser previews; Isolated data models, approval gates and automated integrity checks; Hardware-software feasibility evaluation and bounded prototyping
+- Capabilities (ZH): 多语言 Next.js 旗舰官网、SEO/GEO 与交互式 3D Web 体验；双模式云容器就绪微信小程序与 Canvas 导出；自主多 Agent 编排与 180+ 工具 MCP 底座设计；客户端 3D UV 投影与隐私优先浏览器预览；隔离数据模型、审批关口与自动化完整性门禁；软硬件可行性评估与边界清晰原型
+- Deliverables (EN): Deployable application source; Configuration and test records; Public-safe user documentation; Deployment/rollback notes; Handover and maintenance scope
+- Technology: Next.js, React, TypeScript, Browser 3D / UV projection, MCP orchestration, WeChat Canvas, PostgreSQL
+- Related Anonymized Cases: https://spartina-technology.github.io/spartina-tech-preview/cases/culture-tourism, https://spartina-technology.github.io/spartina-tech-preview/cases/manufacturing-trade, https://spartina-technology.github.io/spartina-tech-preview/cases/digital-entertainment
+
+### 06: Partnership Models / 商业合作模式
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/solutions/partnership-models
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/partnership-models
+- Summary (EN): Project delivery, long-term operations, distribution, joint development and agreed outcome-linked collaboration.
+- Summary (ZH): 项目制交付、长期运营、产品分销、联合开发及双方约定的成果挂钩合作。
+- Description (EN): We work with partners who have good products and supply chains. For suitable projects, Spartina may contribute part of the upfront technical investment and link later compensation to mutually agreed actual business outcomes. This is evaluated case by case and is never a promise of permanent free service.
+- Description (ZH): 我们期待与拥有优质产品及供应链资源的伙伴合作。对于符合条件的项目，米草可承担部分前期技术投入，并根据双方约定的实际商业成果探索后续收益合作。具体项目逐项评估，绝不构成永久免费服务承诺。
+- Scenario (EN): A partner with an industrial device or consumer product can propose a bounded pilot covering verified product material, a landing page or storefront, content production, lead handling and a review cadence. Images #09 and #10 illustrate industrial-equipment presentation and distribution, while #19 explores product packaging. They do not establish a hardware partnership, distribution contract, package specification or sales result.
+- Audience (EN): Product companies, manufacturers, suppliers, channel operators and industry partners with complementary capabilities.
+- Needs (EN): A promising product or channel needs technology, content or operations capacity, but risk and contribution must be aligned transparently.
+- Capabilities (EN): Fixed-scope project delivery; Long-term technical or operating collaboration; Product distribution and joint sales; Joint commercial development; Pilot-based technical investment; Outcome-linked terms by written agreement
+- Capabilities (ZH): 明确范围的项目制交付；长期技术或运营合作；产品分销与联合销售；联合商业开发；基于试点的技术投入；按书面协议约定的成果挂钩条件
+- Deliverables (EN): Scope and pilot success criteria; Contribution and responsibility matrix; Data and brand usage boundaries; Commercial agreement and review cadence
+- Technology: Pilot-first delivery, Shared operating metrics, Documented governance
+- Related Anonymized Cases: https://spartina-technology.github.io/spartina-tech-preview/cases/agriculture-retail, https://spartina-technology.github.io/spartina-tech-preview/cases/cross-border-commerce, https://spartina-technology.github.io/spartina-tech-preview/cases/industrial-exploration
+
+## Owned Brands & Channels (4)
+
+### Partner Studio / Partner Studio
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/brands/partner-studio
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/brands/partner-studio
+- Availability / Status: Product preview / in development / 产品预览 / 开发中 (`preview`)
+- Public Channel: https://studio.spartina.tech
+- Tagline (EN): Phone cases and everyday design objects
+- Tagline (ZH): 手机壳与日常设计物件
+- Description (EN): Phone cases and desk accessories showcased alongside the live multilingual Spartina Studio storefront (en / es / zh) and interactive 15-device 3D phone-case preview (/customize). The 3D customizer runs privacy-first in the browser for preview only—custom orders are not open yet, and supplier imagery is not evidence of our own manufacturing.
+- Description (ZH): 手机壳与桌面配件选品，配合已上线的多语言 Spartina Studio 商店（en / es / zh）及交互式 15 机型实时 3D 手机壳预览（/customize）同步呈现。3D 定制页在浏览器端隐私优先运行，当前仅作预览展示，暂未开放定制下单；供应商图片不代表我方自主生产。
+- Positioning (EN): For consumer-brand and distribution partners that want to validate a focused product selection before scaling. This page presents candidate products and design directions; supplier imagery is not presented as self-designed, self-manufactured or proof of completed sales.
+- How to Explore (EN): Visit the live multilingual Spartina Studio (en / es / zh) to browse clear-case, ring-stand-case and desk-stand directions; Try the interactive 15-device live 3D phone-case preview at /customize (preview-only; custom orders are not open yet); Confirm device compatibility, packaging, image rights and written terms before any channel listing or distribution
+- Products:
+  - Clear Case / 透明手机壳 — Compatibility and availability pending (`preview`)
+  - Ring Stand Case / 支架手机壳 — Selection preview (`preview`)
+  - Desk Stand / 折叠桌面手机支架 — Selection preview (`preview`)
+
+### Games & Interactive Content / 游戏与互动内容
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/brands/games
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/brands/games
+- Availability / Status: Internal production pipeline / prototype / 内部生产管线 / 原型 (`undefined`)
+- Tagline (EN): Original art, paired images and playable content data
+- Tagline (ZH): 原创美术、成对图像与可玩内容数据
+- Description (EN): We produce casual-game artwork and structured level content, including a validated spot-the-difference pipeline. These assets demonstrate production capability; a commercial WeChat game launch is not claimed without release evidence.
+- Description (ZH): 我们生产休闲游戏美术与结构化关卡内容，包括已验证的找不同管线。这些素材展示生产能力；没有上线证据时，不宣称商业微信小游戏已经发布。
+- Positioning (EN): For casual-game, interactive-content and brand-marketing projects that need coherent artwork, structured level data and repeatable review. The registered work demonstrates a content-production pipeline, not a launched commercial game or unverified player metrics.
+- How to Explore (EN): Inspect difference-point coordinates, hints and annotation examples; Assess whether the existing artwork and content structure fit a particular genre and platform; Confirm gameplay scope, platform requirements, music rights and asset licenses before release
+- Products:
+  - Spot-the-Difference Content System / 找不同内容系统 — Validated internal pipeline (`prototype`)
+  - Game Art & Scene Sets / 游戏美术与场景集 — Original production samples (`prototype`)
+
+### Digital Products / 数字壁纸与视觉产品
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/brands/digital-products
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/brands/digital-products
+- Availability / Status: Original collections / public Studio channel / 原创合集 / Studio 公开渠道 (`available`)
+- Public Channel: https://studio.spartina.tech
+- Tagline (EN): Wallpapers and original visual collections
+- Tagline (ZH): 壁纸与原创视觉合集
+- Description (EN): Curated original wallpaper and character-led visual collections showcased on the live multilingual Spartina Studio storefront (https://studio.spartina.tech, en / es / zh). Artwork can also be previewed directly on the interactive 15-device live 3D phone-case studio (/customize, preview-only; custom orders are not open yet). Check the storefront for individual availability.
+- Description (ZH): 精选原创壁纸与角色视觉合集，于已上线的多语言 Spartina Studio 商店（https://studio.spartina.tech，支持 en / es / zh）公开展示。作品亦可直接进入 15 机型交互式实时 3D 手机壳预览页（/customize，仅限预览，定制下单暂未开放）查看贴合效果；具体可售状态以商店页面为准。
+- Positioning (EN): For individuals, content channels and brand collaborators interested in original wallpaper and character-led visual collections. The public Studio channel is the reference for current listings; this portfolio does not imply that every image is separately licensed for commercial reuse.
+- How to Explore (EN): Browse eight registered original wallpapers in the gallery or on the live multilingual Spartina Studio (en / es / zh); Preview selected artwork on 15 exact phone geometries via the browser-side 3D customizer (/customize, preview-only; custom orders not open yet); Confirm current listing format, availability and licensing terms directly on Spartina Studio or via inquiry
+- Products:
+  - Eight-piece Wallpaper Collection / 八款原创数字壁纸合集 — Original digital artwork (`available`)
+
+### Original IP / 原创 IP
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/brands/original-ip
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/brands/original-ip
+- Availability / Status: Character and content exploration / 角色与内容探索 (`undefined`)
+- Tagline (EN): Characters, stories and derivative-product exploration
+- Tagline (ZH): 角色、故事与衍生产品探索
+- Description (EN): Original otter, cat and character experiments connect illustration, digital products and future storytelling. Derivative merchandise is exploratory unless an actual product and sales channel are verified.
+- Description (ZH): 原创水獭、猫与角色实验连接插画、数字产品和未来叙事。除非核实真实商品与销售渠道，衍生周边均按探索阶段展示。
+- Positioning (EN): For storytelling, digital-content and derivative-product collaborations built around original otter, cat and character visuals. Character and merchandise work remains exploratory until a concrete product, release and sales channel are verified.
+- How to Explore (EN): Review character expression, scene and visual-direction samples; Discuss a bounded story, content series or limited product concept; Validate audience response and licensing before investing in inventory or mass production
+- Products:
+  - Otter Character Series / 水獭角色系列 — Original visual IP / derivatives exploratory (`in-development`)
+
+## Anonymized Case Studies (6)
+
+### CASE 01: Manufacturing & International Trade / 制造业与国际贸易
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/cases/manufacturing-trade
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/cases/manufacturing-trade
+- Maturity / Status: Anonymized delivery capability / 匿名交付能力 (`delivery`)
+- Summary (EN): CRM, overseas customer development, business email and inquiry workflows for export teams.
+- Summary (ZH): 面向外贸团队的 CRM、海外客户开发、商务邮件与询盘工作流。
+- Background (EN): Manufacturers entering overseas markets need a repeatable way to manage prospects, conversations, inquiries and follow-up across individuals and mailboxes.
+- Challenge (EN): Customer context is fragmented, follow-up is manual, and management cannot distinguish qualified inquiries from routine correspondence without a shared process.
+- Approach (EN): Pair AI-assisted prospect research with a structured customer and inquiry model tied to existing mailboxes. Compliance-gated outbound workflows run through Universal Email MCP with automated reply classification and human-owned follow-up reminders.
+- Approach (ZH): 将 AI 辅助潜客研究与围绕现有邮箱构建的结构化客户及询盘模型相结合，通过 Universal Email MCP 执行带合规闸门的外发工作流，并完成自动回复分类与人工主导的跟进提醒。
+- Built (EN): AI-assisted prospect research and qualification records; Account, contact and inquiry CRM data model; Compliance-gated outbound Email MCP with human approval; Automated reply classification, follow-up tasks and sales stages; Activity views and role-based data separation
+- Deliverables (EN): Configured sales workflow; Email integration and operating guide; Synthetic-data demonstrations; Test and permission records
+- Technology: CRM data model, AI prospect research, Universal Email MCP, SMTP / IMAP, Reply classification, PostgreSQL
+- Impact / Boundary Statement (EN): Verified outputs are limited to implemented functions and workflow tests. No response-rate, revenue or customer-acquisition result is published.
+- Impact / Boundary Statement (ZH): 可验证成果限于已实现功能与工作流测试；不发布回复率、收入或获客结果。
+
+### CASE 02: Agriculture & Direct-to-Consumer Retail / 农业品牌与产地直销
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/cases/agriculture-retail
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/cases/agriculture-retail
+- Maturity / Status: Anonymous operations and readiness work / assets pending authorization / 匿名运营与准备工作 / 素材授权待确认 (`restricted`)
+- Summary (EN): WeChat commerce, product governance, agricultural marketing content and enterprise-purchasing development.
+- Summary (ZH): 微信商城、商品信息治理、农产品营销内容与企业采购客户开发。
+- Background (EN): An agricultural brand needs to present products reliably to consumers while preparing for seasonal campaigns, distribution and corporate gifting inquiries.
+- Challenge (EN): Unconfirmed prices, stock, packaging and product claims can make a storefront commercially unsafe; client photographs and videos also require item-level public authorization.
+- Approach (EN): Separate confirmed product facts from pending claims before publishing, pair a dual-track retail mini-program and B2B procurement workflow, and standardize creative assets using a reusable Creative Pattern Library and short-video quality rubric under strict SKU/media governance.
+- Approach (ZH): 在上线前将已确认商品事实与待核实宣传严格隔离，协同建设消费者零售小程序与 B2B 采购双轨流程，并在严格的商品 SKU/素材治理下以可复用 Creative Pattern Library 与短视频质量量表规范创意产出。
+- Built (EN): Dual-track retail mini-program and B2B procurement foundation; Strict SKU specification, pricing and media authorization governance; Creative Pattern Library and short-video quality rubric workflow; Poster, packaging-copy and enterprise-gifting inquiry process
+- Deliverables (EN): Storefront screens and catalog structure; Content drafts and launch controls; Enterprise-purchase inquiry outline; Asset authorization register
+- Technology: WeChat mini program, SKU & media governance, Creative Pattern Library, Short-video quality rubric, Content automation
+- Impact / Boundary Statement (EN): No sales, conversion or customer-count result is claimed. Public agricultural photographs remain excluded until authorization is confirmed.
+- Impact / Boundary Statement (ZH): 不宣称销售额、转化率或客户数量；农业实拍在授权确认前继续不予公开。
+
+### CASE 03: Culture, Tourism & Digital Experiences / 文旅与文化数字体验
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/cases/culture-tourism
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/cases/culture-tourism
+- Maturity / Status: Reviewed digital prototype / platform approval and print integration pending / 已审核数字原型 / 平台审核与打印集成待完成 (`prototype`)
+- Summary (EN): A personalized cultural souvenir newspaper and WeChat mini-program layout system.
+- Summary (ZH): 个性化文化纪念报与微信小程序版式系统。
+- Background (EN): Cultural venues and tourism operators want visitors to turn their own text and photos into a meaningful keepsake without exposing personal data or promising unavailable hardware.
+- Challenge (EN): The product must combine editorial Chinese/English typography, personalization and mobile export. Onsite printing and venue operations are separate acceptance steps.
+- Approach (EN): Deliver a full-stack, dual-mode cloud-container-ready mini-program combining trilingual editorial templates, personalized photo/text composition and client-side Canvas PNG export. Physical print handoff and venue hardware remain separate future integrations.
+- Approach (ZH): 构建支持双模式与云容器就绪部署的全栈小程序原型，整合三语编辑模板、个性化图文排版与客户端 Canvas PNG 导出；现场打印交接与场馆硬件作为独立的后续集成环节。
+- Built (EN): Full-stack dual-mode cloud-container-ready mini-program architecture; Trilingual editorial layout templates and typography system; Photo and text personalization with live Canvas preview and PNG export; Privacy boundary and print-integration acceptance documentation
+- Deliverables (EN): Interactive digital proof; Template and typography system; Review notes and acceptance checklist
+- Technology: WeChat mini program, Cloud-container-ready stack, TypeScript, HTML5 Canvas PNG export, Trilingual editorial layout
+- Impact / Boundary Statement (EN): Layout and export functions can be tested. No visitor volume, venue revenue, official WeChat release or hardware delivery is claimed.
+- Impact / Boundary Statement (ZH): 可测试排版与导出功能；不宣称游客量、场馆收入、微信正式发布或硬件交付。
+
+### CASE 04: Cross-Border Commerce & Consumer Brands / 跨境电商与消费品牌
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/cases/cross-border-commerce
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/cases/cross-border-commerce
+- Maturity / Status: In-house practice + anonymized service work / 自营实践 + 匿名服务工作 (`own-practice`)
+- Summary (EN): Product visuals, digital storefront content and brand operations, separated into in-house practice and anonymous delivery.
+- Summary (ZH): 产品视觉、数字商城内容与品牌运营，明确区分自营实践和匿名交付。
+- Background (EN): Consumer products need consistent imagery and product information across storefront, social and distribution channels.
+- Challenge (EN): High volumes of visual content must remain commercially accurate and stylistically coherent, while own-brand experiments must not be presented as external client work.
+- Approach (EN): Separate owned storefront practice from anonymous client services. Build a multilingual Studio storefront with an interactive 15-device live 3D customizer, technical SEO/GEO metadata (llms.txt and reciprocal hreflang), and draft-only overseas campaign packs—explicitly labeling owned assets, supplier selections and concepts.
+- Approach (ZH): 将自营商店实践与匿名客户服务清晰分离。打造支持 SEO/GEO（llms.txt 与互惠 hreflang）的多语言 Studio 商店、15 机型交互式实时 3D 定制预览与草稿态海外营销素材包，并严格标注自有资产、供应商选品图与概念设计。
+- Built (EN): Multilingual Studio storefront (en / es / zh) with curated original wallpapers; Interactive 15-device live 3D phone-case customizer (preview-only; zero-upload UV projection); SEO/GEO foundations including llms.txt and reciprocal hreflang metadata; Draft-only overseas campaign asset pack and supplier selection workflow
+- Deliverables (EN): Digital artwork sets; Product image candidates; Storefront pages and brand copy; Content production templates
+- Technology: Next.js multilingual storefront, Browser 3D UV customizer, SEO / GEO (llms.txt, hreflang), Generative imaging, Draft-only campaign workflow
+- Impact / Boundary Statement (EN): Actual visual and storefront outputs are shown. No unverified sales growth, conversion rate or client result is published.
+- Impact / Boundary Statement (ZH): 展示实际视觉与商城输出；不发布未经核实的销售增长、转化率或客户结果。
+
+### CASE 05: Digital Entertainment & Creative Industries / 数字娱乐与创意产业
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/cases/digital-entertainment
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/cases/digital-entertainment
+- Maturity / Status: Validated internal production pipeline / not a launched game claim / 已验证内部生产管线 / 不代表游戏已上线 (`prototype`)
+- Summary (EN): Spot-the-difference gameplay assets, controlled image editing and structured level annotation.
+- Summary (ZH): 找不同玩法素材、可控图像编辑与结构化关卡标注。
+- Background (EN): Mini-games and interactive content need paired images and answer metadata that can be imported into level configuration, not just standalone illustrations.
+- Challenge (EN): Generated changes must be visually reviewable, answer coordinates must be accurate, and hints/descriptions need a consistent data format.
+- Approach (EN): Connect image generation and local editing with a human-reviewed annotation tool. Export A/B images, coordinates, radii, hints and descriptions as structured level data.
+- Approach (ZH): 将图像生成与局部编辑连接到人工审核的标注工具，导出 A/B 图、坐标、半径、提示与描述等结构化关卡数据。
+- Built (EN): A/B image-pair pipeline; Difference coordinate and radius annotation; Hints and descriptions; Level-ready JSON export
+- Deliverables (EN): Image pairs and answer metadata; Annotation workflow; Original character and scene assets
+- Technology: ComfyUI, ControlNet, Image editing, Annotation UI, JSON
+- Impact / Boundary Statement (EN): Pipeline functions and sample outputs are visible. No commercial game launch, player count or revenue is claimed.
+- Impact / Boundary Statement (ZH): 可查看管线功能与样例输出；不宣称商业游戏上线、玩家数量或收入。
+
+### CASE 06: Industrial Technology & Intelligent Manufacturing / 工业技术与智能制造
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/cases/industrial-exploration
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/cases/industrial-exploration
+- Maturity / Status: Industry exploration / concept / 行业探索 / 概念 (`exploration`)
+- Summary (EN): Industrial product digitalization, technical visualization and international market-development exploration.
+- Summary (ZH): 工业产品数字化、技术可视化与国际市场开发探索。
+- Background (EN): Robotics, electromechanical equipment and industrial technology companies need clearer product narratives and qualified international conversations.
+- Challenge (EN): The direction is exploratory: concept visuals and internal prototypes must not be described as completed customer deliveries or measured model improvements.
+- Approach (EN): Explore multilingual corporate flagship web engineering, technical visualization and structured inquiry workflows for industrial companies. Publish only clearly labeled concept and prototype material until an authorized engagement is confirmed.
+- Approach (ZH): 面向工业企业探索多语言企业旗舰官网工程、技术可视化与结构化询盘工作流；在正式授权合作前，仅公开明确标注的概念与原型材料。
+- Built (EN): Multilingual corporate flagship web engineering concepts; Technical data and product visualization prototypes; Anonymous industrial narrative and market-development workflow concept; Exploration scope and strict validation boundaries
+- Deliverables (EN): Exploration scope; Concept visuals; Prototype workflow
+- Technology: Multilingual flagship web engineering, Technical visualization, CRM, Market workflows
+- Impact / Boundary Statement (EN): No customer, deployment, sales or model-performance outcome is claimed.
+- Impact / Boundary Statement (ZH): 不宣称客户、部署、销售或模型性能成果。
+
+## Labs & Engineering Systems (7)
+
+### Spartina Grass / Spartina Grass (`grass`)
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/labs/grass
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/labs/grass
+- Maturity: Operating internal gateway & coordination agent; public scope only / 内部运行网关与协调 Agent；仅公开高层范围
+- Problem (EN): Distributed teams and autonomous agents need isolated, auditable messaging, briefing and coordination across concurrent projects.
+- Problem (ZH): 分布式团队与自主 Agent 需要在多项目并行时，进行隔离、可审计的消息协作、简报汇总与升级协调。
+- Description (EN): An enterprise messaging and team-coordination agent built on a Linux-native gateway. Grass enforces per-room isolation and allowlist governance, persists outgoing messages in an outbox with idempotent deduplication, applies per-project cooldowns with canonical reporter attribution, delivers structured multi-project briefings with owner escalation, and connects bidirectionally to Spartina Forge. Public material is restricted to high-level architecture; internal hosts, credentials, chat records and execution endpoints are excluded.
+- Description (ZH): 基于 Linux 原生网关的企业消息与团队协调 Agent。Grass 实施按群隔离与白名单治理，通过持久化发件箱与幂等去重保障消息投递，结合按项目冷却机制与规范化报告人归因，支持结构化多项目简报与负责人升级机制，并与 Spartina Forge 建立双向桥接。公开内容仅限高层架构，不包含内部主机、凭证、聊天记录和执行入口。
+- Capabilities (EN): Linux-native messaging gateway with per-room isolation and allowlist governance; Persistent outbox queue with idempotent deduplication and delivery state tracking; Per-project cooldowns and canonical reporter attribution across concurrent notifications; Structured multi-project briefing, follow-up synthesis and owner escalation; Bidirectional Spartina Forge bridge for task dispatch and status feedback; Tool invocation, MCP integration and scheduled recurring workflows
+- Capabilities (ZH): Linux 原生消息网关，支持按群隔离与白名单治理；持久化发件箱队列，具备幂等去重与投递状态追踪；跨并行通知的按项目冷却机制与规范化报告人归因；结构化多项目简报、跟进汇总与负责人升级机制；与 Spartina Forge 的双向桥接，支持任务派发与状态回传；工具调用、MCP 集成与定时周期工作流
+
+### Spartina Forge / Spartina Forge (`forge`)
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/labs/forge
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/labs/forge
+- Maturity: Operating internal control plane; public scope only / 内部运行控制面；仅公开高层范围
+- Problem (EN): Multi-agent coding, media and operations loops require strict tool boundaries, resilient model routing and human-in-the-loop approval.
+- Problem (ZH): 多 Agent 编码、媒体与运营闭环需要严格的工具权限边界、高可用模型路由与人工审批关口。
+- Description (EN): Spartina's autonomous multi-agent control plane and MCP harness. Forge exposes 186 MCP tools (105 read-only) separated by strict read-only versus mutating boundaries and AST token-hardening guards, orchestrates pattern-to-experiment video-production loops backed by a closed-loop video scorecard with strict null ≠ 0 semantics, routes inference across dual-node local LLM failover targets, and enforces human-in-the-loop approval gates before sensitive actions. This website has no connection to Forge administration or internal deployments.
+- Description (ZH): 米草的自主多 Agent 控制面与 MCP 编排底座。Forge 封装 186 个 MCP 工具（其中 105 个只读），严格区分只读与变更边界并配备 AST 令牌加固护栏，编排配备严格 null ≠ 0 语义闭环视频评分卡的创意实验流程，支持双节点本地 LLM 故障转移路由，并在敏感操作前强制执行人工审批关口。本网站不连接 Forge 管理后台，也不公开内部部署或客户数据。
+- Capabilities (EN): 186 MCP tools (105 read-only) with strict read-only versus mutating permission boundaries; AST token-hardening guards protecting dynamic code, prompt and tool execution boundaries; Closed-loop video scorecard with strict null ≠ 0 semantics and pattern-to-experiment checklists; Dual-node local LLM failover routing for resilient agent execution; Human-in-the-loop approval gates for external, costly or mutating steps; Structured development/content task queues and verifiable audit records
+- Capabilities (ZH): 186 个 MCP 工具（105 个只读），严格区分只读与变更权限边界；AST 令牌加固护栏，保护动态代码、提示词与工具执行边界；严格区分 null ≠ 0 语义的闭环视频评分卡与模式实验审核清单；双节点本地 LLM 故障转移路由，保障 Agent 执行连续性；对外、高成本或变更步骤的人工审批关口；结构化开发/内容任务队列与可核查审计记录
+
+### Universal Email MCP / Universal Email MCP (`email-mcp`)
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/labs/email-mcp
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/labs/email-mcp
+- Maturity: Operating independent service; credentials excluded / 独立运行服务；凭证与账号不公开
+- Problem (EN): Business outreach and inquiry handling need isolated multi-mailbox automation with compliance guardrails and human send approval.
+- Problem (ZH): 商务沟通与询盘处理需要隔离的多邮箱自动化、合规护栏以及人工发送审批。
+- Description (EN): An independent SMTP/IMAP orchestration service exposing isolated multi-mailbox workflows through MCP. It enforces compliance and template guardrails, a global send-gate with human approval controls, structured inbox triage, and CRM synchronization—keeping mailbox credentials and account data strictly separated. This website's contact form never exposes internal sending endpoints.
+- Description (ZH): 通过 MCP 暴露隔离多邮箱工作流的独立 SMTP/IMAP 编排服务。内置合规与模板护栏、全局发送闸门与人工审批控制、结构化收件箱分拣及 CRM 同步，确保各邮箱凭证与账号数据严格隔离。本站联系表单不暴露内部发送接口。
+- Capabilities (EN): Isolated multi-mailbox SMTP/IMAP orchestration with per-account boundaries; Compliance checks, approved templates and unsubscribe-safe guardrails; Global send-gate and human-in-the-loop approval before outbound delivery; Structured inbox triage, reply classification and CRM synchronization
+- Capabilities (ZH): 按账号隔离的多邮箱 SMTP/IMAP 编排与边界控制；合规检查、获批模板与退订保护护栏；全局发送闸门与对外投递前的人工审批控制；结构化收件箱分拣、回复分类与 CRM 同步
+
+### AI Video Factory / AI 视频工厂 (`video-factory`)
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/labs/video-factory
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/labs/video-factory
+- Maturity: Internal production engine / public reel pending cleared assets / 内部生产引擎 / 公开作品集待授权素材
+- Problem (EN): Repeatable AI video production demands unified asset lineage, reliable multi-GPU scheduling and objective creative quality review.
+- Problem (ZH): 可复现的 AI 视频生产需要统一的资产谱系、可靠的多 GPU 调度以及客观的创意质量评审。
+- Description (EN): A multi-GPU generative video production engine paired with Creative Studio. Every project, shot, asset and revision lives in a single-source-of-truth registry; a 3-GPU parallel worker pool executes jobs via atomic device leasing and memory guards; reusable creative rules are captured in a Creative Pattern Library scored against an 8-dimension quality rubric inside a browser review studio. Public galleries carry cleared items only—no missing MP4 is presented as a playable demo.
+- Description (ZH): 配备 Creative Studio 的多 GPU 生成式视频生产引擎。所有项目、镜头、素材与版本统一登记于单一真相源注册表；3-GPU 并行 Worker 池通过原子设备租约与显存保护调度任务；可复用的创意规律沉淀于 Creative Pattern Library，并在浏览器评审工作台中按 8 维质量量表评估。公开画廊仅展示已授权素材，不将缺失视频伪装为可播放 Demo。
+- Capabilities (EN): Single-source-of-truth registry for projects, shots, assets and versions; 3-GPU parallel worker pool with atomic device leasing and memory guards; Reusable Creative Pattern Library with an 8-dimension quality rubric; Browser review studio for frame comparison, feedback and asset packaging
+- Capabilities (ZH): 项目、镜头、素材与版本的单一真相源注册表；具备原子设备租约与显存保护的 3-GPU 并行 Worker 池；可复用的 Creative Pattern Library 与 8 维质量评分量表；用于逐帧对比、反馈审阅与资产打包的浏览器评审工作台
+
+### Generative AI Systems / 生成式 AI 系统 (`generative-systems`)
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/labs/generative-systems
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/labs/generative-systems
+- Maturity: Project delivery, internal pipelines & live browser 3D preview / 项目交付、内部管线与在线浏览器 3D 预览
+- Problem (EN): Brands, games and custom products need style-locked image pipelines alongside real-time, privacy-first browser 3D customization.
+- Problem (ZH): 品牌、游戏与定制产品既需要风格锁定的图像管线，也需要实时、隐私优先的浏览器端 3D 定制预览。
+- Description (EN): Combines controlled ComfyUI and ControlNet pipelines for style-locked image series and A/B annotation datasets with real-time browser 3D POD phone-case customization. In the interactive 3D preview, users map artwork onto 15+ exact device geometries via client-side UV projection with zero server upload—delivering instant, privacy-first visualization before production readiness.
+- Description (ZH): 将用于风格锁定图像系列与 A/B 标注数据集的可控 ComfyUI/ControlNet 管线，与实时浏览器端 3D POD 手机壳定制预览相结合。在交互式 3D 预览中，用户可将作品通过客户端 UV 投影映射到 15+ 精确机型几何体上，全程零服务器上传，实现隐私优先的即时可视化预览。
+- Capabilities (EN): Style-locked ComfyUI and ControlNet image generation pipelines; A/B image pairs, coordinate annotation metadata and quality filtering; Real-time browser 3D POD customization across 15+ exact device geometries; Client-side artwork UV projection with zero-server-upload privacy-first preview
+- Capabilities (ZH): 风格锁定的 ComfyUI 与 ControlNet 图像生成管线；A/B 成对图像、坐标标注元数据与质量筛选；覆盖 15+ 精确机型几何体的实时浏览器 3D POD 定制预览；客户端作品 UV 投影，全程零服务器上传的隐私优先预览
+
+### Data & Cloud Infrastructure / 数据与云基础设施 (`infrastructure`)
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/labs/infrastructure
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/labs/infrastructure
+- Maturity: Shared hybrid engineering foundation / 共享混合工程底座
+- Problem (EN): AI products and commercial sites require resilient local inference, strict secret isolation and verifiable multi-channel delivery.
+- Problem (ZH): AI 产品与商业站点需要高可用的本地推理、严格的密钥隔离以及可验证的多渠道交付。
+- Description (EN): A hybrid local multi-GPU inference and cloud engineering foundation. It pairs dual-node quantized multimodal LLM failover with isolated data and secret registries, reproducible SSR and static multi-channel delivery, and automated privacy and site-integrity verification gates. Only high-level architecture is published—no server addresses, ports, credentials or administration URLs.
+- Description (ZH): 混合本地多 GPU 推理与云端工程底座。结合双节点量化多模态 LLM 故障转移、隔离的数据与密钥注册表、可复现的 SSR 与静态多渠道交付，以及自动化隐私与站点完整性验证门禁。仅公开高层架构，不披露服务器地址、端口、凭证或管理 URL。
+- Capabilities (EN): Dual-node quantized multimodal LLM failover across local multi-GPU infrastructure; Isolated data stores, content registries and secret management boundaries; Reproducible SSR and static export delivery across web and preview channels; Automated privacy scans, link/asset integrity checks and rollback planning
+- Capabilities (ZH): 跨本地多 GPU 基础设施的双节点量化多模态 LLM 故障转移；隔离的数据存储、内容注册表与密钥管理边界；面向 Web 与预览渠道的可复现 SSR 及静态导出交付；自动化隐私扫描、链接/资源完整性检查与回滚规划
+
+### Universal Publishing MCP / Universal Publishing MCP 统一发布网关 (`publishing-mcp`)
+- EN URL: https://spartina-technology.github.io/spartina-tech-preview/labs/publishing-mcp
+- ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/labs/publishing-mcp
+- Maturity: Draft-first gateway / overseas OAuth channels authorization-gated / 草稿优先网关 / 海外 OAuth 渠道授权受控
+- Problem (EN): Multi-platform publishing demands consistent formatting, compliant AI disclosures, OAuth lifecycle governance and human review before content goes live.
+- Problem (ZH): 多平台内容分发需要统一格式适配、合规 AI 标识、OAuth 授权生命周期治理，以及上线前的人工审核。
+- Description (EN): A multi-platform content adaptation and draft-first publishing gateway exposed via MCP. It prepares WeChat Official Account drafts alongside an extensible adapter architecture for YouTube, LinkedIn, Pinterest and short-video channels, pairing OAuth authorization lifecycles with an independent queue worker featuring protocol guards and login-state detection, platform AI-disclosure compliance and closed-loop feedback sync. Overseas OAuth channels remain authorization-gated and draft-first—no automated public post occurs without explicit human approval.
+- Description (ZH): 通过 MCP 提供多平台内容适配与草稿优先发布的统一网关。支持微信公众号草稿准备，并面向 YouTube、LinkedIn、Pinterest 与短视频渠道提供可扩展适配器架构；结合 OAuth 授权生命周期与配备协议护栏和登录态检测的独立队列 Worker，覆盖平台 AI 披露合规与闭环反馈同步。海外 OAuth 渠道当前仍保持授权受控与草稿优先状态，未经明确人工审批不会自动公开发布。
+- Capabilities (EN): WeChat Official Account draft preparation and formatting adaptation; Extensible adapter architecture for YouTube, LinkedIn, Pinterest and short-video channels; Independent queue worker with idempotency keys, protocol guards and login-state detection; OAuth authorization lifecycle governance, AI-disclosure checks and draft-first approval controls; Closed-loop scorecard synchronization back to editorial and creative pattern registries
+- Capabilities (ZH): 微信公众号草稿准备与多格式排版适配；面向 YouTube、LinkedIn、Pinterest 与短视频渠道的可扩展适配器架构；具备幂等键、协议护栏与登录态检测的独立队列 Worker；OAuth 授权生命周期治理、AI 披露合规检查与草稿优先审批控制；回流至内容与创意模式注册表的闭环评分卡同步
+
+## Research Directions (4)
+
+### Artificial Intelligence & Multimodal Learning / 人工智能与多模态学习 (`ai-multimodal`)
+- Status: Ongoing research / 研究中 (`ongoing`)
+- Description (EN): Applied vision, language and structured-data methods connecting generation, evaluation rubrics and business workflows.
+- Description (ZH): 面向视觉、语言与结构化数据的应用方法，连接生成、评估量表与业务工作流。
+
+### Computer Vision & Medical Intelligence / 计算机视觉与医学智能 (`computer-vision`)
+- Status: Ongoing research / 研究中 (`ongoing`)
+- Description (EN): Visual recognition, image-quality assessment and strict validation boundaries. No patient data is published on this website.
+- Description (ZH): 视觉识别、图像质量评估与严格验证边界；本站不公开任何患者数据。
+
+### Digital Twins & Simulation / 数字孪生与模拟 (`digital-twins`)
+- Status: Experimental prototype / 实验原型 (`experimental`)
+- Description (EN): Spatial geometries, browser UV constraints and verifiable simulation limits; visual previews are not claimed as validated physics.
+- Description (ZH): 空间几何、浏览器 UV 约束与可验证模拟边界；视觉预览不表述为经验证物理仿真。
+
+### Mathematics & Scientific Computing / 数学与科学计算 (`scientific-computing`)
+- Status: Ongoing research / 研究中 (`ongoing`)
+- Description (EN): Applied geometry, inverse problems, numerical experiments and reproducible verification workflows.
+- Description (ZH): 应用几何、反问题、数值实验与可复现验证流程。
+
+## Publications
+
+- Public peer-reviewed publications registry: currently empty (`0` listed items). No preprints or unverified manuscripts are claimed as published.
+
+## Canonical Routes (EN)
+
+- https://spartina-technology.github.io/spartina-tech-preview/
+- https://spartina-technology.github.io/spartina-tech-preview/solutions
+- https://spartina-technology.github.io/spartina-tech-preview/brands
+- https://spartina-technology.github.io/spartina-tech-preview/cases
+- https://spartina-technology.github.io/spartina-tech-preview/labs
+- https://spartina-technology.github.io/spartina-tech-preview/team
+- https://spartina-technology.github.io/spartina-tech-preview/contact
+- https://spartina-technology.github.io/spartina-tech-preview/workplace
+- https://spartina-technology.github.io/spartina-tech-preview/industrial
+- https://spartina-technology.github.io/spartina-tech-preview/education
+- https://spartina-technology.github.io/spartina-tech-preview/visual-assets
+- https://spartina-technology.github.io/spartina-tech-preview/game-assets
+- https://spartina-technology.github.io/spartina-tech-preview/workflows
+- https://spartina-technology.github.io/spartina-tech-preview/solutions/enterprise-digitalization
+- https://spartina-technology.github.io/spartina-tech-preview/solutions/sales-growth
+- https://spartina-technology.github.io/spartina-tech-preview/solutions/commerce-distribution
+- https://spartina-technology.github.io/spartina-tech-preview/solutions/creative-marketing
+- https://spartina-technology.github.io/spartina-tech-preview/solutions/custom-development
+- https://spartina-technology.github.io/spartina-tech-preview/solutions/partnership-models
+- https://spartina-technology.github.io/spartina-tech-preview/brands/partner-studio
+- https://spartina-technology.github.io/spartina-tech-preview/brands/games
+- https://spartina-technology.github.io/spartina-tech-preview/brands/digital-products
+- https://spartina-technology.github.io/spartina-tech-preview/brands/original-ip
+- https://spartina-technology.github.io/spartina-tech-preview/cases/manufacturing-trade
+- https://spartina-technology.github.io/spartina-tech-preview/cases/agriculture-retail
+- https://spartina-technology.github.io/spartina-tech-preview/cases/culture-tourism
+- https://spartina-technology.github.io/spartina-tech-preview/cases/cross-border-commerce
+- https://spartina-technology.github.io/spartina-tech-preview/cases/digital-entertainment
+- https://spartina-technology.github.io/spartina-tech-preview/cases/industrial-exploration
+- https://spartina-technology.github.io/spartina-tech-preview/labs/grass
+- https://spartina-technology.github.io/spartina-tech-preview/labs/forge
+- https://spartina-technology.github.io/spartina-tech-preview/labs/email-mcp
+- https://spartina-technology.github.io/spartina-tech-preview/labs/video-factory
+- https://spartina-technology.github.io/spartina-tech-preview/labs/generative-systems
+- https://spartina-technology.github.io/spartina-tech-preview/labs/infrastructure
+- https://spartina-technology.github.io/spartina-tech-preview/labs/publishing-mcp
+
+## Canonical Routes (ZH)
+
+- https://spartina-technology.github.io/spartina-tech-preview/zh
+- https://spartina-technology.github.io/spartina-tech-preview/zh/solutions
+- https://spartina-technology.github.io/spartina-tech-preview/zh/brands
+- https://spartina-technology.github.io/spartina-tech-preview/zh/cases
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs
+- https://spartina-technology.github.io/spartina-tech-preview/zh/team
+- https://spartina-technology.github.io/spartina-tech-preview/zh/contact
+- https://spartina-technology.github.io/spartina-tech-preview/zh/workplace
+- https://spartina-technology.github.io/spartina-tech-preview/zh/industrial
+- https://spartina-technology.github.io/spartina-tech-preview/zh/education
+- https://spartina-technology.github.io/spartina-tech-preview/zh/visual-assets
+- https://spartina-technology.github.io/spartina-tech-preview/zh/game-assets
+- https://spartina-technology.github.io/spartina-tech-preview/zh/workflows
+- https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/enterprise-digitalization
+- https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/sales-growth
+- https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/commerce-distribution
+- https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/creative-marketing
+- https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/custom-development
+- https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/partnership-models
+- https://spartina-technology.github.io/spartina-tech-preview/zh/brands/partner-studio
+- https://spartina-technology.github.io/spartina-tech-preview/zh/brands/games
+- https://spartina-technology.github.io/spartina-tech-preview/zh/brands/digital-products
+- https://spartina-technology.github.io/spartina-tech-preview/zh/brands/original-ip
+- https://spartina-technology.github.io/spartina-tech-preview/zh/cases/manufacturing-trade
+- https://spartina-technology.github.io/spartina-tech-preview/zh/cases/agriculture-retail
+- https://spartina-technology.github.io/spartina-tech-preview/zh/cases/culture-tourism
+- https://spartina-technology.github.io/spartina-tech-preview/zh/cases/cross-border-commerce
+- https://spartina-technology.github.io/spartina-tech-preview/zh/cases/digital-entertainment
+- https://spartina-technology.github.io/spartina-tech-preview/zh/cases/industrial-exploration
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs/grass
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs/forge
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs/email-mcp
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs/video-factory
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs/generative-systems
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs/infrastructure
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs/publishing-mcp
