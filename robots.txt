@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://spartina.tech/sitemap.xml
+Sitemap: https://spartina-technology.github.io/spartina-tech-preview/sitemap.xml
