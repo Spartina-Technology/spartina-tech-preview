@@ -58,6 +58,12 @@
 - Deliverables (EN): Prospect and inquiry data model; Communication templates and workflow; Email/account configuration checklist; Service and industry keyword matrix; Measurement and follow-up operating guide
 - Technology: CRM, Universal Email MCP, Universal Publishing MCP (77 tools), Campaign Pack v2.0 & Forge Computer-Use, SMTP / IMAP, SEO / GEO (llms.txt, hreflang)
 - Related Anonymized Cases: https://spartina-technology.github.io/spartina-tech-preview/cases/manufacturing-trade, https://spartina-technology.github.io/spartina-tech-preview/cases/industrial-exploration
+- Standardized Merchant Growth Architecture (STANDARDIZED MERCHANT GROWTH ARCHITECTURE · SPT-GROWTH-001): Modular commercial tiers & 3-layer KPI funnel from domestic to global markets.
+- Modular Commercial Tiers: 01 Content Pilot Pack (14-day cycle · 10–15 original short videos); 02 Account Growth Sprint (30-day cycle · capped batch · official-backend net-growth review); 03 Monthly Growth Subscription (Monthly / quarterly cadence · continuous A/B pattern refresh); 04 Performance-Linked Commerce Distribution (Written distribution annex · settled strictly on net valid orders)
+- 3-Layer Measurable KPI Funnel: L1 Traffic Layer [Views / Completion Rate / Organic Followers] -> L2 Conversion Layer [Product Clicks / Add-to-Cart / Checkout Rate] -> L3 Revenue Layer [Net GMV / Valid Orders / Contribution Margin]
+- Multi-Market Execution Tracks: Domestic Short-Video Commerce (Douyin, Xiaohongshu (RedNote)); Global Omnichannel Growth (Pinterest (~200K owner-reported baseline), YouTube Shorts, Instagram, TikTok Shop, LinkedIn B2B)
+- Growth Engineering Stack: Content Pattern Library (8-Dimension Rubric); Spartina Video Studio; Universal Publishing MCP (77 Tools); Spartina Commerce Intelligence (data.spartina.tech)
+- Governance Boundary: Governance boundary (SPT-GROWTH-001 architecture): Merchants retain 100% account and brand ownership; AI-assisted content follows platform disclosure and factual authenticity rules; all scope limits, KPI acceptance criteria, and net valid-order terms are governed by written agreements with zero guaranteed revenue or fabricated GMV claims.
 
 ### 03: Commerce & Distribution / 电商运营与产品分销
 - EN URL: https://spartina-technology.github.io/spartina-tech-preview/solutions/commerce-distribution
@@ -90,6 +96,12 @@
 - Deliverables (EN): Curated image/video works; Channel-specific exports; Style and prompt lineage where appropriate; Review and revision record; Organized asset library
 - Technology: ComfyUI, ControlNet, Multi-GPU video engine, Creative Pattern Library, Universal Publishing MCP
 - Related Anonymized Cases: https://spartina-technology.github.io/spartina-tech-preview/cases/cross-border-commerce, https://spartina-technology.github.io/spartina-tech-preview/cases/digital-entertainment, https://spartina-technology.github.io/spartina-tech-preview/cases/culture-tourism
+- Standardized Merchant Growth Architecture (AI SHORT-VIDEO MERCHANT GROWTH SYSTEM · SPT-GROWTH-001): Standardized creative production tied directly to a 3-layer commerce KPI ladder.
+- Modular Commercial Tiers: 01 Content Pilot Pack (14-day cycle · 10–15 original short videos); 02 Account Growth Sprint (30-day cycle · capped batch · official-backend net-growth review); 03 Monthly Growth Subscription (Monthly / quarterly cadence · continuous A/B pattern refresh); 04 Performance-Linked Commerce Distribution (Written distribution annex · settled strictly on net valid orders)
+- 3-Layer Measurable KPI Funnel: L1 Traffic Layer [Views / Completion Rate / Organic Followers] -> L2 Conversion Layer [Product Clicks / Add-to-Cart / Checkout Rate] -> L3 Revenue Layer [Net GMV / Valid Orders / Contribution Margin]
+- Multi-Market Execution Tracks: Domestic Short-Video Commerce (Douyin, Xiaohongshu (RedNote)); Global Omnichannel Growth (Pinterest (~200K owner-reported baseline), YouTube Shorts, Instagram, TikTok Shop, LinkedIn B2B)
+- Growth Engineering Stack: Content Pattern Library (8-Dimension Rubric); Spartina Video Studio; Universal Publishing MCP (77 Tools); Spartina Commerce Intelligence (data.spartina.tech)
+- Governance Boundary: Governance boundary (SPT-GROWTH-001 architecture): Merchants retain 100% account and brand ownership; AI-assisted content follows platform disclosure and factual authenticity rules; all scope limits, KPI acceptance criteria, and net valid-order terms are governed by written agreements with zero guaranteed revenue or fabricated GMV claims.
 
 ### 05: Custom Development / 定制技术开发
 - EN URL: https://spartina-technology.github.io/spartina-tech-preview/solutions/custom-development
