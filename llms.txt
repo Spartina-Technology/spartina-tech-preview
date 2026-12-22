@@ -15,7 +15,8 @@
 
 - Client names, confidential engagement details, internal hosts, private IP addresses, ports, server filesystem paths, credentials, and operational admin URLs are strictly excluded from all public routes.
 - Case studies describe anonymized capability scopes and clearly separate own practice, reviewed prototypes, and exploratory concepts. No unverified revenue, conversion, defect-detection lift, or player-metric claims are made.
-- Publishing & outreach gateways are draft-first and authorization-gated: overseas OAuth channels (YouTube, LinkedIn, Pinterest, short-video) require explicit human approval before any public post.
+- Publishing & outreach gateways (77 publishing MCP tools; shared OAuth session service with cloud callback relay on data.spartina.tech) are draft-first and authorization-gated: WeChat Official Account workflows prepare drafts first, and overseas OAuth channels (YouTube, LinkedIn, Pinterest, short-video) require explicit human approval before any public post.
+- Autonomous engineering & context-digest loops enforce strict isolation: Forge exposes 190 MCP tools in a 5-server 415+ tool MCP Hub with bounded Linux namespace sandbox (`bwrap`) verification, while Grass's 24/7 context digest loop operates under strict room isolation (proposals only; zero autonomous production code mutation).
 - Research directions distinguish ongoing engineering from published work; the public publications list is currently empty (zero fabricated papers). Medical/computer-vision work publishes zero patient data. Digital-twin browser previews are not claimed as validated physics simulations.
 - Owned digital product previews link to https://studio.spartina.tech as the reference for current public availability; supplier imagery is never represented as self-manufactured output or proof of completed sales.
 
