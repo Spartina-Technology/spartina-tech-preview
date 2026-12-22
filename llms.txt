@@ -1,49 +1,59 @@
 # Spartina Technology (米草科技)
 
-> AI, software engineering, digital commerce, owned digital products, and applied scientific innovation. Bilingual public corporate website (English & Simplified Chinese).
+> AI agent infrastructure (Forge & Grass), AI short-video & merchant growth systems, and consumer 3D POD & global digital commerce (Spartina Studio). Bilingual public corporate website (English & Simplified Chinese).
 
 ## Public Links
 
 - Website (EN): https://spartina-technology.github.io/spartina-tech-preview/
 - Website (ZH): https://spartina-technology.github.io/spartina-tech-preview/zh
 - Spartina Studio Storefront: https://studio.spartina.tech
+- Spartina Studio 3D Case Customizer (21 NA Flagships): https://studio.spartina.tech/customize
+- Spartina Studio Wallpaper Library (154+ Wallpapers / 10 Collections): https://studio.spartina.tech/wallpapers
 - GitHub Organization: https://github.com/Spartina-Technology
+- Corporate Contact: yingda.yu@spartina.tech
 - Full Context Index: https://spartina-technology.github.io/spartina-tech-preview/llms-full.txt
 - Sitemap: https://spartina-technology.github.io/spartina-tech-preview/sitemap.xml
+
+## Core 2026 Pillars & Capabilities
+
+- **AI Agent Infrastructure (Spartina Forge R19–R21 & Grass):** 190 Forge MCP tools inside a 5-server 415+ tool MCP Hub, 12-tab unified Core · Workbenches · System console (including the Video Studio workstation), bounded 4-stage autonomous improvement loop with Linux namespace `bwrap` sandboxed RSI verification, and 24/7 Grass operational digest under strict room isolation (proposals only; zero autonomous production code mutation).
+- **AI Short-Video Merchant Growth Model:** Powered by the Creative Pattern Library and 8-dimension quality rubric, delivered through standardized pilot, growth, monthly subscription, and mutually agreed performance-linked merchant programs (zero fabricated revenue claims).
+- **Global Growth Engine & Omnichannel Distribution:** Universal Publishing MCP (77 MCP tools + shared OAuth session service with cloud callback relay on data.spartina.tech) covering draft-first WeChat Official Account preparation and authorization-gated Pinterest, YouTube Shorts, Instagram, TikTok, and LinkedIn adapters. Own-studio Pinterest channel baseline: ~200K monthly organic views (owner-reported internal operational baseline; not an external guarantee).
+- **Consumer 3D POD & Global Commerce (Spartina Studio):** Live multilingual storefront (en / es / zh) offering 154+ original wallpapers across 10 curated collections, a multi-brand 3D PBR phone-case studio covering 21 North American flagships across Apple, Samsung, and Google with 2D print-safe mold-fit, Multi-Case Bundle economics, and Forge AIGC custom art studio.
 
 ## Strict Anonymization & Truthfulness Boundaries
 
 - Client names, confidential engagement details, internal hosts, private IP addresses, ports, server filesystem paths, credentials, and operational admin URLs are strictly excluded from all public routes.
-- Case studies describe anonymized capability scopes and clearly separate own practice, reviewed prototypes, and exploratory concepts. No unverified revenue, conversion, defect-detection lift, or player-metric claims are made.
-- Publishing & outreach gateways (77 publishing MCP tools; shared OAuth session service with cloud callback relay on data.spartina.tech) are draft-first and authorization-gated: WeChat Official Account workflows prepare drafts first, and overseas OAuth channels (YouTube, LinkedIn, Pinterest, short-video) require explicit human approval before any public post.
-- Autonomous engineering & context-digest loops enforce strict isolation: Forge exposes 190 MCP tools in a 5-server 415+ tool MCP Hub with bounded Linux namespace sandbox (`bwrap`) verification, while Grass's 24/7 context digest loop operates under strict room isolation (proposals only; zero autonomous production code mutation).
+- Case studies describe anonymized capability scopes and clearly separate own practice, reviewed prototypes, and exploratory concepts. No unverified client revenue, conversion, defect-detection lift, or player-metric claims are made.
+- Publishing & outreach gateways (77 publishing MCP tools; shared OAuth session service with cloud callback relay on data.spartina.tech) are draft-first and authorization-gated: WeChat Official Account workflows prepare drafts first, and overseas OAuth channels (Pinterest, YouTube Shorts, Instagram, TikTok, LinkedIn) require explicit human approval before any public post.
+- Autonomous engineering & context-digest loops enforce strict isolation: Forge exposes 190 Forge MCP tools in a 5-server 415+ tool MCP Hub with bounded Linux namespace sandbox (`bwrap`) verification, while Grass's 24/7 operational context digest loop operates under strict room isolation (proposals only; zero autonomous production code mutation).
 - Research directions distinguish ongoing engineering from published work; the public publications list is currently empty (zero fabricated papers). Medical/computer-vision work publishes zero patient data. Digital-twin browser previews are not claimed as validated physics simulations.
 - Owned digital product previews link to https://studio.spartina.tech as the reference for current public availability; supplier imagery is never represented as self-manufactured output or proof of completed sales.
 
 ## Commercial Solutions (6)
 
 - [Enterprise Digitalization / 企业数字化](https://spartina-technology.github.io/spartina-tech-preview/solutions/enterprise-digitalization): CRM, intelligent service, management systems and workflow automation built around your actual sales and operations.
-- [Sales & Growth / 智能获客与商业增长](https://spartina-technology.github.io/spartina-tech-preview/solutions/sales-growth): Overseas market development, prospect and contact management, business email, inquiry handling, SEO and GEO.
+- [Sales & Growth / 智能获客与商业增长](https://spartina-technology.github.io/spartina-tech-preview/solutions/sales-growth): Global Growth Engine, omnichannel distribution (Pinterest / YouTube Shorts / Instagram / TikTok / LinkedIn), outbound Email MCP, CRM, and technical SEO/GEO.
 - [Commerce & Distribution / 电商运营与产品分销](https://spartina-technology.github.io/spartina-tech-preview/solutions/commerce-distribution): WeChat commerce, product content, digital channels, distribution, brand operations and enterprise purchasing.
-- [Creative & Marketing / 创意内容与商业营销](https://spartina-technology.github.io/spartina-tech-preview/solutions/creative-marketing): AI-assisted image, video and text production for products, campaigns, brands, games and original IP.
+- [Creative & Marketing / 创意内容与商业营销](https://spartina-technology.github.io/spartina-tech-preview/solutions/creative-marketing): AI Short-Video Merchant Growth Model, Creative Pattern Library (8-dimension rubric), style-locked visual production, games and original IP.
 - [Custom Development / 定制技术开发](https://spartina-technology.github.io/spartina-tech-preview/solutions/custom-development): Websites, WeChat mini programs, custom software, AI agents, MCP integrations and digital experiences.
-- [Partnership Models / 商业合作模式](https://spartina-technology.github.io/spartina-tech-preview/solutions/partnership-models): Project delivery, long-term operations, distribution, joint development and agreed outcome-linked collaboration.
+- [Partnership Models / 商业合作模式](https://spartina-technology.github.io/spartina-tech-preview/solutions/partnership-models): Standardized pilot, growth, subscription, project delivery, distribution, and written performance-linked merchant programs.
 
 ## Owned Brands & Channels (4)
 
-- [Partner Studio / Partner Studio](https://spartina-technology.github.io/spartina-tech-preview/brands/partner-studio): Phone cases and everyday design objects (Product preview / in development) — https://studio.spartina.tech
+- [Spartina Studio / Spartina Studio](https://spartina-technology.github.io/spartina-tech-preview/brands/spartina-studio): Multi-brand 3D PBR phone-case studio & original wallpaper storefront (Live storefront · 21-flagship 3D studio) — https://studio.spartina.tech/customize?utm_source=spartina_tech&utm_medium=brands&utm_campaign=studio_bridge
 - [Games & Interactive Content / 游戏与互动内容](https://spartina-technology.github.io/spartina-tech-preview/brands/games): Original art, paired images and playable content data (Internal production pipeline / prototype)
-- [Digital Products / 数字壁纸与视觉产品](https://spartina-technology.github.io/spartina-tech-preview/brands/digital-products): Wallpapers and original visual collections (Original collections / public Studio channel) — https://studio.spartina.tech
+- [Digital Products / 数字壁纸与视觉产品](https://spartina-technology.github.io/spartina-tech-preview/brands/digital-products): 154+ original wallpapers across 10 curated collections (154+ wallpapers · 10 live collections) — https://studio.spartina.tech/wallpapers?utm_source=spartina_tech&utm_medium=brands&utm_campaign=studio_bridge
 - [Original IP / 原创 IP](https://spartina-technology.github.io/spartina-tech-preview/brands/original-ip): Characters, stories and derivative-product exploration (Character and content exploration)
 
 ## Anonymized Case Studies (6)
 
 - [Manufacturing & International Trade / 制造业与国际贸易](https://spartina-technology.github.io/spartina-tech-preview/cases/manufacturing-trade): CRM, overseas customer development, business email and inquiry workflows for export teams. (Anonymized delivery capability)
-- [Agriculture & Direct-to-Consumer Retail / 农业品牌与产地直销](https://spartina-technology.github.io/spartina-tech-preview/cases/agriculture-retail): WeChat commerce, product governance, agricultural marketing content and enterprise-purchasing development. (Anonymous operations and readiness work / assets pending authorization)
-- [Culture, Tourism & Digital Experiences / 文旅与文化数字体验](https://spartina-technology.github.io/spartina-tech-preview/cases/culture-tourism): A personalized cultural souvenir newspaper and WeChat mini-program layout system. (Reviewed digital prototype / platform approval and print integration pending)
-- [Cross-Border Commerce & Consumer Brands / 跨境电商与消费品牌](https://spartina-technology.github.io/spartina-tech-preview/cases/cross-border-commerce): Product visuals, digital storefront content and brand operations, separated into in-house practice and anonymous delivery. (In-house practice + anonymized service work)
-- [Digital Entertainment & Creative Industries / 数字娱乐与创意产业](https://spartina-technology.github.io/spartina-tech-preview/cases/digital-entertainment): Spot-the-difference gameplay assets, controlled image editing and structured level annotation. (Validated internal production pipeline / not a launched game claim)
-- [Industrial Technology & Intelligent Manufacturing / 工业技术与智能制造](https://spartina-technology.github.io/spartina-tech-preview/cases/industrial-exploration): Industrial product digitalization, technical visualization and international market-development exploration. (Industry exploration / concept)
+- [Agriculture & Direct-to-Consumer Retail / 农业品牌与产地直销](https://spartina-technology.github.io/spartina-tech-preview/cases/agriculture-retail): WeChat commerce, product governance, agricultural marketing content and enterprise-purchasing development. (Operations readiness · assets pending)
+- [Culture, Tourism & Digital Experiences / 文旅与文化数字体验](https://spartina-technology.github.io/spartina-tech-preview/cases/culture-tourism): A personalized cultural souvenir newspaper and WeChat mini-program layout system. (Reviewed digital prototype)
+- [Cross-Border Commerce & Consumer Brands / 跨境电商与消费品牌](https://spartina-technology.github.io/spartina-tech-preview/cases/cross-border-commerce): Product visuals, digital storefront content and brand operations, separated into in-house practice and anonymous delivery. (In-house studio & client services)
+- [Digital Entertainment & Creative Industries / 数字娱乐与创意产业](https://spartina-technology.github.io/spartina-tech-preview/cases/digital-entertainment): Spot-the-difference gameplay assets, controlled image editing and structured level annotation. (Validated internal pipeline)
+- [Industrial Technology & Intelligent Manufacturing / 工业技术与智能制造](https://spartina-technology.github.io/spartina-tech-preview/cases/industrial-exploration): Industrial product digitalization, technical visualization and international market-development exploration. (Industry exploration · concept)
 
 ## Labs & Engineering Systems (7)
 
@@ -51,7 +61,7 @@
 - [Spartina Forge / Spartina Forge](https://spartina-technology.github.io/spartina-tech-preview/labs/forge): Multi-agent coding, media and operations loops require strict tool boundaries, resilient model routing and human-in-the-loop approval. (Operating internal control plane; public scope only)
 - [Universal Email MCP / Universal Email MCP](https://spartina-technology.github.io/spartina-tech-preview/labs/email-mcp): Business outreach and inquiry handling need isolated multi-mailbox automation with compliance guardrails and human send approval. (Operating independent service; credentials excluded)
 - [AI Video Factory / AI 视频工厂](https://spartina-technology.github.io/spartina-tech-preview/labs/video-factory): Repeatable AI video production demands unified asset lineage, reliable multi-GPU scheduling and objective creative quality review. (Internal production engine / public reel pending cleared assets)
-- [Generative AI Systems / 生成式 AI 系统](https://spartina-technology.github.io/spartina-tech-preview/labs/generative-systems): Brands, games and custom products need style-locked image pipelines alongside real-time, privacy-first browser 3D customization. (Project delivery, internal pipelines & live browser 3D preview)
+- [Generative AI Systems / 生成式 AI 系统](https://spartina-technology.github.io/spartina-tech-preview/labs/generative-systems): Brands, games and custom products need style-locked image pipelines alongside real-time, privacy-first browser 3D customization. (Live Studio 3D PBR engine & production pipelines)
 - [Data & Cloud Infrastructure / 数据与云基础设施](https://spartina-technology.github.io/spartina-tech-preview/labs/infrastructure): AI products and commercial sites require resilient local inference, strict secret isolation and verifiable multi-channel delivery. (Shared hybrid engineering foundation)
 - [Universal Publishing MCP / Universal Publishing MCP 统一发布网关](https://spartina-technology.github.io/spartina-tech-preview/labs/publishing-mcp): Multi-platform publishing demands consistent formatting, compliant AI disclosures, OAuth lifecycle governance and human review before content goes live. (Draft-first gateway / overseas OAuth channels authorization-gated)
 
@@ -83,7 +93,7 @@
 - https://spartina-technology.github.io/spartina-tech-preview/solutions/creative-marketing
 - https://spartina-technology.github.io/spartina-tech-preview/solutions/custom-development
 - https://spartina-technology.github.io/spartina-tech-preview/solutions/partnership-models
-- https://spartina-technology.github.io/spartina-tech-preview/brands/partner-studio
+- https://spartina-technology.github.io/spartina-tech-preview/brands/spartina-studio
 - https://spartina-technology.github.io/spartina-tech-preview/brands/games
 - https://spartina-technology.github.io/spartina-tech-preview/brands/digital-products
 - https://spartina-technology.github.io/spartina-tech-preview/brands/original-ip
@@ -122,7 +132,7 @@
 - https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/creative-marketing
 - https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/custom-development
 - https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/partnership-models
-- https://spartina-technology.github.io/spartina-tech-preview/zh/brands/partner-studio
+- https://spartina-technology.github.io/spartina-tech-preview/zh/brands/spartina-studio
 - https://spartina-technology.github.io/spartina-tech-preview/zh/brands/games
 - https://spartina-technology.github.io/spartina-tech-preview/zh/brands/digital-products
 - https://spartina-technology.github.io/spartina-tech-preview/zh/brands/original-ip
