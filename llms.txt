@@ -1,26 +1,26 @@
 # Spartina Technology (米草科技)
 
-> Production AI agent infrastructure (Spartina Forge & Grass), multi-GPU audio-video & merchant growth systems (SPT-GROWTH-001 & Campaign Pack v3.0), and flagship multilingual consumer 3D POD & 4K generative commerce (Spartina Studio V4.5). Bilingual public corporate website (English & Simplified Chinese).
+> Production AI agent infrastructure (Spartina Forge & Grass), Forge generation infrastructure, audio-video & merchant growth systems (SPT-GROWTH-001 & Campaign Pack v3.0 / v4.2), and flagship multilingual consumer 3D POD & 4K generative commerce (Spartina Studio V7.0). Bilingual public corporate website (English & Simplified Chinese).
 
 ## Public Links
 
-- Website (EN): https://www.spartina.tech/
-- Website (ZH): https://www.spartina.tech/zh
-- Spartina Studio V4.5 Flagship Storefront (EN / ES / ZH): https://studio.spartina.tech
+- Website (EN): https://spartina-technology.github.io/spartina-tech-preview/
+- Website (ZH): https://spartina-technology.github.io/spartina-tech-preview/zh
+- Spartina Studio V7.0 Flagship Storefront (EN / ES / ZH): https://studio.spartina.tech
 - Spartina Studio Live 3D Custom Phone Case Studio (21 NA Flagships, $32–$39 Pre-Order): https://studio.spartina.tech/customize
-- Spartina Studio 4K AI Art & Motion Video Lab (Free Proofs, $1 RealESRGAN 4x & Wan 2.1 1080p Export + 100% Copyright Certificate): https://studio.spartina.tech/aigc
-- Spartina Studio Curated 4K Digital Wallpaper Gallery (154+ Artworks across 6 Aesthetic Worlds, $0.10 Single / $1.00 15-Pack): https://studio.spartina.tech/wallpapers
+- Spartina Studio AI Atelier (clean previews, available HD exports and source-specific usage rights): https://studio.spartina.tech/aigc
+- Spartina Studio Museum-Curated 4K Wallpaper Gallery (Curated Digital Art, Zero-Watermark Previews, $0.10 Single / $1.00 15-Pack): https://studio.spartina.tech/wallpapers
 - YouTube Official Channels: https://www.youtube.com/@Spartina_Studio & https://www.youtube.com/@Dean-0324
 - GitHub Organization: https://github.com/Spartina-Technology
 - Corporate Contact: yingda.yu@spartina.tech
-- Full Context Index: https://www.spartina.tech/llms-full.txt
-- Sitemap: https://www.spartina.tech/sitemap.xml
+- Full Context Index: https://spartina-technology.github.io/spartina-tech-preview/llms-full.txt
+- Sitemap: https://spartina-technology.github.io/spartina-tech-preview/sitemap.xml
 
 ## Core 2026 Pillars & Verified Production Architecture
 
 - **Spartina Forge & Grass Agent (Unified MCP Workspace):** 190 Forge MCP tools inside a 5-server 415+ tool MCP Hub, 12-tab unified Core · Workbenches · System console (including the Video Studio workstation), bounded 4-stage autonomous improvement loop with Linux namespace `bwrap` sandboxed RSI verification, approval-gated Forge Computer-Use browser-automation handoff schemas, and Grass Linux-native WeChat proactive project reporting + 24/7 operational context digest under strict room isolation (proposals only; zero autonomous production code mutation).
-- **Dedicated Multi-GPU Inference & Overseas TLS 1.3 Gateway:** Isolated dual-lane ComfyUI GPU inference (separating fast Flux-1 Krea, Z-Image Turbo & Qwen Visual still generation from Wan 2.1 14B FP8 motion video synthesis), RealESRGAN 4x (2304x4096) Super-Resolution, and MiniMax H3 FL2VA synchronized stereo audio-video mastering—bridged securely to global cloud storefronts via an encrypted overseas TLS 1.3 gateway while vaulting unwatermarked masters privately.
-- **Passwordless Commerce & @spartina.tech Transactional Fulfillment (Spartina Studio V4.5):** Minimal Neon serverless Postgres entitlement ledger paired with Shopify Headless Storefront GraphQL + Multi-Wallet Express Checkout (Apple Pay, Google Pay, PayPal, Venmo, Cards) and implicit-TLS SMTPS `@spartina.tech` transactional email fulfillment. Powers three live consumer pillars: (1) `/customize` 21-flagship WebGL/Three.js 3D phone-case studio (Apple 15 / Samsung 4 / Google 2, $32–$39 Pre-Order with 15%–25% multi-case savings + complimentary 4K AI Lab Pass); (2) `/aigc` free-proof-first 4K AI Art & Motion Video Lab ($1 unlock + SHA-256 100% Buyer Copyright Assignment Certificate); and (3) `/wallpapers` 154+ original 4K artworks across 6 aesthetic worlds / 10 collections ($0.10 single pick or $1.00 pick-any-15 pack).
+- **Generation infrastructure & model qualification:** Forge manages creative workflows. New image and video models, cross-node capacity, commercial usage rights and export modes require qualification; current availability is shown in Studio.
+- **Entitlement-Backed Commerce & @spartina.tech Transactional Delivery (Spartina Studio V7.0):** Minimal Neon serverless Postgres entitlement ledger paired with Shopify Headless Storefront GraphQL checkout and implicit-TLS SMTPS `@spartina.tech` transactional receipt delivery (live payment methods, HD export options, and source-specific usage rights are shown directly in Studio). Powers three live consumer pillars: (1) `/customize` 21-flagship WebGL/Three.js 3D phone-case studio (Apple 15 / Samsung 4 / Google 2, $32–$39 Pre-Order with 15%–25% multi-case savings + complimentary 4K AI Atelier Pass); (2) `/aigc` zero-watermark 4K AI Atelier V7.0 (available HD export options and source-specific usage rights); and (3) `/wallpapers` curated digital artworks ($0.10 single pick or $1.00 pick-any-15 pack).
 - **AI Short-Video Merchant Growth (SPT-GROWTH-001) & Global Growth Engine (Campaign Pack v3.0):** Standardized 4-tier commercial architecture (Content Pilot Pack, Account Growth Sprint, Monthly Growth Subscription, Performance-Linked Commerce Distribution) governed by a 3-Layer Measurable KPI Funnel (Traffic -> Conversion -> Revenue / Contribution Margin), spanning domestic short-video commerce (Douyin, Xiaohongshu) and global omnichannel distribution (multi-locale EN/ES/ZH Pinterest Rich Pins ~200K owner-reported monthly organic baseline, YouTube `@Spartina_Studio` / `@Dean-0324` 1080x1920 Shorts pipeline, Instagram, TikTok Shop, LinkedIn B2B) via Universal Publishing MCP (77 MCP tools + shared OAuth callback relay on data.spartina.tech) and approval-gated Forge Computer-Use handoff.
 
 ## Strict Anonymization & Truthfulness Boundaries
@@ -34,38 +34,38 @@
 
 ## Commercial Solutions (6)
 
-- [Enterprise Digitalization / 企业数字化](https://www.spartina.tech/solutions/enterprise-digitalization): CRM, intelligent service, management systems and workflow automation built around your actual sales and operations.
-- [Sales & Growth / 智能获客与商业增长](https://www.spartina.tech/solutions/sales-growth): Global Growth Engine, Campaign Pack v3.0 (multi-locale Pinterest Rich Pins, YouTube Shorts, Instagram, TikTok, Xiaohongshu RedNote & LinkedIn), Email MCP, Forge Computer-Use handoff, CRM & technical SEO/GEO.
-- [Commerce & Distribution / 电商运营与产品分销](https://www.spartina.tech/solutions/commerce-distribution): WeChat commerce, product content, digital channels, distribution, brand operations and enterprise purchasing.
-- [Creative & Marketing / 创意内容与商业营销](https://www.spartina.tech/solutions/creative-marketing): AI Short-Video Merchant Growth Model, Creative Pattern Library (8-dimension rubric), style-locked visual production, games and original IP.
-- [Custom Development / 定制技术开发](https://www.spartina.tech/solutions/custom-development): Websites, WeChat mini programs, custom software, AI agents, MCP integrations and digital experiences.
-- [Partnership Models / 商业合作模式](https://www.spartina.tech/solutions/partnership-models): Standardized pilot, growth, subscription, project delivery, distribution, and written performance-linked merchant programs.
+- [Enterprise Digitalization / 企业数字化](https://spartina-technology.github.io/spartina-tech-preview/solutions/enterprise-digitalization): CRM, intelligent service, management systems and workflow automation built around your actual sales and operations.
+- [Sales & Growth / 智能获客与商业增长](https://spartina-technology.github.io/spartina-tech-preview/solutions/sales-growth): Global Growth Engine, Campaign Pack v3.0 (multi-locale Pinterest Rich Pins, YouTube Shorts, Instagram, TikTok, Xiaohongshu RedNote & LinkedIn), Email MCP, Forge Computer-Use handoff, CRM & technical SEO/GEO.
+- [Commerce & Distribution / 电商运营与产品分销](https://spartina-technology.github.io/spartina-tech-preview/solutions/commerce-distribution): WeChat commerce, product content, digital channels, distribution, brand operations and enterprise purchasing.
+- [Creative & Marketing / 创意内容与商业营销](https://spartina-technology.github.io/spartina-tech-preview/solutions/creative-marketing): AI Short-Video Merchant Growth Model, Creative Pattern Library (8-dimension rubric), style-locked visual production, games and original IP.
+- [Custom Development / 定制技术开发](https://spartina-technology.github.io/spartina-tech-preview/solutions/custom-development): Websites, WeChat mini programs, custom software, AI agents, MCP integrations and digital experiences.
+- [Partnership Models / 商业合作模式](https://spartina-technology.github.io/spartina-tech-preview/solutions/partnership-models): Standardized pilot, growth, subscription, project delivery, distribution, and written performance-linked merchant programs.
 
 ## Owned Brands & Channels (4)
 
-- [Spartina Studio / Spartina Studio](https://www.spartina.tech/brands/spartina-studio): Live 3D custom phone-case studio, 4K AI Art & Motion Lab & editorial wallpaper storefront (Live V4.5 storefront · 3D Cases · 4K AI Lab · 154 Wallpapers) — https://studio.spartina.tech/customize?utm_source=spartina_tech&utm_medium=corp_funnel&utm_campaign=v4_flagship
-- [Games & Interactive Content / 游戏与互动内容](https://www.spartina.tech/brands/games): Original art, paired images and playable content data (Internal production pipeline / prototype)
-- [Digital Products / 数字壁纸与视觉产品](https://www.spartina.tech/brands/digital-products): 154 original 4K artworks across 6 aesthetic worlds ($0.10 single / $1.00 15-pack) (154 live 4K wallpapers · $0.10 single / $1 15-pack) — https://studio.spartina.tech/wallpapers?utm_source=spartina_tech&utm_medium=corp_funnel&utm_campaign=v4_flagship
-- [Original IP / 原创 IP](https://www.spartina.tech/brands/original-ip): Characters, stories and derivative-product exploration (Character and content exploration)
+- [Spartina Studio / Spartina Studio](https://spartina-technology.github.io/spartina-tech-preview/brands/spartina-studio): Live 3D custom phone-case studio, zero-watermark 4K AI Atelier V7.0 & museum wallpaper storefront (Live V7.0 storefront · 3D Cases · AI Atelier · Museum 4K Art) — https://studio.spartina.tech/customize?utm_source=spartina_tech&utm_medium=corp_funnel&utm_campaign=v4_flagship
+- [Games & Interactive Content / 游戏与互动内容](https://spartina-technology.github.io/spartina-tech-preview/brands/games): Original art, paired images and playable content data (Internal production pipeline / prototype)
+- [Digital Products / 数字壁纸与视觉产品](https://spartina-technology.github.io/spartina-tech-preview/brands/digital-products): Museum-curated 4K digital artwork ($0.10 single / $1.00 15-pack · zero-watermark previews) (curated wallpapers · $0.10 each / $1 15-pack) — https://studio.spartina.tech/wallpapers?utm_source=spartina_tech&utm_medium=corp_funnel&utm_campaign=v4_flagship
+- [Original IP / 原创 IP](https://spartina-technology.github.io/spartina-tech-preview/brands/original-ip): Characters, stories and derivative-product exploration (Character and content exploration)
 
 ## Anonymized Case Studies (6)
 
-- [Manufacturing & International Trade / 制造业与国际贸易](https://www.spartina.tech/cases/manufacturing-trade): CRM, overseas customer development, business email and inquiry workflows for export teams. (Anonymized delivery capability)
-- [Agriculture & Direct-to-Consumer Retail / 农业品牌与产地直销](https://www.spartina.tech/cases/agriculture-retail): WeChat commerce, product governance, agricultural marketing content and enterprise-purchasing development. (Operations readiness · assets pending)
-- [Culture, Tourism & Digital Experiences / 文旅与文化数字体验](https://www.spartina.tech/cases/culture-tourism): A personalized cultural souvenir newspaper and WeChat mini-program layout system. (Reviewed digital prototype)
-- [Cross-Border Commerce & Consumer Brands / 跨境电商与消费品牌](https://www.spartina.tech/cases/cross-border-commerce): Multilingual 3D POD & 4K generative commerce flagship (Spartina Studio V4.5), passwordless multi-wallet fulfillment, and Campaign Pack v3.0 global growth—cleanly separated from anonymous client delivery. (In-house studio & client services)
-- [Digital Entertainment & Creative Industries / 数字娱乐与创意产业](https://www.spartina.tech/cases/digital-entertainment): Spot-the-difference gameplay assets, controlled image editing and structured level annotation. (Validated internal pipeline)
-- [Industrial Technology & Intelligent Manufacturing / 工业技术与智能制造](https://www.spartina.tech/cases/industrial-exploration): Industrial product digitalization, technical visualization and international market-development exploration. (Industry exploration · concept)
+- [Manufacturing & International Trade / 制造业与国际贸易](https://spartina-technology.github.io/spartina-tech-preview/cases/manufacturing-trade): CRM, overseas customer development, business email and inquiry workflows for export teams. (Anonymized delivery capability)
+- [Agriculture & Direct-to-Consumer Retail / 农业品牌与产地直销](https://spartina-technology.github.io/spartina-tech-preview/cases/agriculture-retail): WeChat commerce, product governance, agricultural marketing content and enterprise-purchasing development. (Operations readiness · assets pending)
+- [Culture, Tourism & Digital Experiences / 文旅与文化数字体验](https://spartina-technology.github.io/spartina-tech-preview/cases/culture-tourism): A personalized cultural souvenir newspaper and WeChat mini-program layout system. (Reviewed digital prototype)
+- [Cross-Border Commerce & Consumer Brands / 跨境电商与消费品牌](https://spartina-technology.github.io/spartina-tech-preview/cases/cross-border-commerce): Multilingual 3D POD & 4K generative commerce flagship (Spartina Studio V7.0), checkout and fulfillment integration, and Campaign Pack v3.0 global growth—cleanly separated from anonymous client delivery. (In-house studio & client services)
+- [Digital Entertainment & Creative Industries / 数字娱乐与创意产业](https://spartina-technology.github.io/spartina-tech-preview/cases/digital-entertainment): Spot-the-difference gameplay assets, controlled image editing and structured level annotation. (Validated internal pipeline)
+- [Industrial Technology & Intelligent Manufacturing / 工业技术与智能制造](https://spartina-technology.github.io/spartina-tech-preview/cases/industrial-exploration): Industrial product digitalization, technical visualization and international market-development exploration. (Industry exploration · concept)
 
 ## Labs & Engineering Systems (7)
 
-- [Spartina Grass / Spartina Grass](https://www.spartina.tech/labs/grass): Distributed teams and autonomous agents need isolated, auditable Linux-native WeChat project reporting, multi-project briefing and coordination. (Production Linux-native WeChat reporting & 24/7 coordination gateway)
-- [Spartina Forge / Spartina Forge](https://www.spartina.tech/labs/forge): Autonomous multi-agent coding, generative media and growth workflows require a unified MCP workspace, strict tool boundaries and human approval gates. (Production multi-agent control plane · Unified 190 / 415+ tool MCP workspace)
-- [Universal Email MCP / Universal Email MCP](https://www.spartina.tech/labs/email-mcp): B2B outreach and passwordless digital commerce require isolated multi-mailbox governance alongside instant @spartina.tech transactional fulfillment. (Approval-gated multi-mailbox MCP & @spartina.tech transactional SMTPS)
-- [AI Video Factory / AI 视频工厂](https://www.spartina.tech/labs/video-factory): Broadcast-ready AI short video and motion AIGC require synchronized audio-video models, dedicated multi-GPU isolation and objective quality rubrics. (Multi-GPU MiniMax H3 & Wan 2.1 audio-video engine · 1080p NVENC mastering)
-- [Generative AI Systems / 生成式 AI 系统](https://www.spartina.tech/labs/generative-systems): Consumer 3D POD and 4K digital art storefronts need low-latency GPU inference, watermark-protected free proofs, verifiable copyright certificates and precise 3D shell fitting. (Live Studio V4.5 · Overseas TLS 1.3 Dual-GPU Bridge · 4K AI Lab & 21-Flagship 3D)
-- [Data & Cloud Infrastructure / 数据与云基础设施](https://www.spartina.tech/labs/infrastructure): Global AI storefronts and enterprise agents require encrypted GPU-to-cloud bridging, passwordless commerce ledgers and strict secret isolation. (Dedicated Multi-GPU + Overseas TLS 1.3 Gateway + Neon/Shopify Cloud Stack)
-- [Universal Publishing MCP / Universal Publishing MCP 统一发布网关](https://www.spartina.tech/labs/publishing-mcp): Global multilingual growth across Pinterest, YouTube Shorts and bilingual social platforms demands consistent Rich Pin / Shorts packaging, OAuth governance and human signoff. (Campaign Pack v3.0 · Draft-first 77-tool publishing gateway · OAuth gated)
+- [Spartina Grass / Spartina Grass](https://spartina-technology.github.io/spartina-tech-preview/labs/grass): Distributed teams and autonomous agents need isolated, auditable Linux-native WeChat project reporting, multi-project briefing and coordination. (Production Linux-native WeChat reporting & 24/7 coordination gateway)
+- [Spartina Forge / Spartina Forge](https://spartina-technology.github.io/spartina-tech-preview/labs/forge): Autonomous multi-agent coding, generative media and growth workflows require a unified MCP workspace, strict tool boundaries and human approval gates. (Production multi-agent control plane · Unified 190 / 415+ tool MCP workspace)
+- [Universal Email MCP / Universal Email MCP](https://spartina-technology.github.io/spartina-tech-preview/labs/email-mcp): B2B outreach and passwordless digital commerce require isolated multi-mailbox governance alongside instant @spartina.tech transactional fulfillment. (Approval-gated multi-mailbox MCP & @spartina.tech transactional SMTPS)
+- [AI Video Factory / AI 视频工厂](https://spartina-technology.github.io/spartina-tech-preview/labs/video-factory): Broadcast-ready AI short video and motion AIGC require synchronized audio-video models, dedicated multi-GPU isolation and objective quality rubrics. (Video workflow · model qualification)
+- [Generative AI Systems / 生成式 AI 系统](https://spartina-technology.github.io/spartina-tech-preview/labs/generative-systems): Consumer 3D POD and 4K digital art storefronts need low-latency multi-node GPU inference, clean zero-watermark previews, separate high-resolution export, and source-specific usage rights. (Live Studio interface · generation qualification)
+- [Data & Cloud Infrastructure / 数据与云基础设施](https://spartina-technology.github.io/spartina-tech-preview/labs/infrastructure): Global AI storefronts and enterprise agents require encrypted GPU-to-cloud bridging, passwordless commerce ledgers and strict secret isolation. (Forge orchestration · Neon / Shopify integration)
+- [Universal Publishing MCP / Universal Publishing MCP 统一发布网关](https://spartina-technology.github.io/spartina-tech-preview/labs/publishing-mcp): Global multilingual growth across Pinterest, YouTube Shorts and bilingual social platforms demands consistent Rich Pin / Shorts packaging, OAuth governance and human signoff. (Campaign Pack v3.0 · Draft-first 77-tool publishing gateway · OAuth gated)
 
 ## Research Directions (4)
 
@@ -76,78 +76,78 @@
 
 ## Canonical Routes (EN)
 
-- https://www.spartina.tech/
-- https://www.spartina.tech/solutions
-- https://www.spartina.tech/brands
-- https://www.spartina.tech/cases
-- https://www.spartina.tech/labs
-- https://www.spartina.tech/team
-- https://www.spartina.tech/contact
-- https://www.spartina.tech/workplace
-- https://www.spartina.tech/industrial
-- https://www.spartina.tech/education
-- https://www.spartina.tech/visual-assets
-- https://www.spartina.tech/game-assets
-- https://www.spartina.tech/workflows
-- https://www.spartina.tech/solutions/enterprise-digitalization
-- https://www.spartina.tech/solutions/sales-growth
-- https://www.spartina.tech/solutions/commerce-distribution
-- https://www.spartina.tech/solutions/creative-marketing
-- https://www.spartina.tech/solutions/custom-development
-- https://www.spartina.tech/solutions/partnership-models
-- https://www.spartina.tech/brands/spartina-studio
-- https://www.spartina.tech/brands/games
-- https://www.spartina.tech/brands/digital-products
-- https://www.spartina.tech/brands/original-ip
-- https://www.spartina.tech/cases/manufacturing-trade
-- https://www.spartina.tech/cases/agriculture-retail
-- https://www.spartina.tech/cases/culture-tourism
-- https://www.spartina.tech/cases/cross-border-commerce
-- https://www.spartina.tech/cases/digital-entertainment
-- https://www.spartina.tech/cases/industrial-exploration
-- https://www.spartina.tech/labs/grass
-- https://www.spartina.tech/labs/forge
-- https://www.spartina.tech/labs/email-mcp
-- https://www.spartina.tech/labs/video-factory
-- https://www.spartina.tech/labs/generative-systems
-- https://www.spartina.tech/labs/infrastructure
-- https://www.spartina.tech/labs/publishing-mcp
+- https://spartina-technology.github.io/spartina-tech-preview/
+- https://spartina-technology.github.io/spartina-tech-preview/solutions
+- https://spartina-technology.github.io/spartina-tech-preview/brands
+- https://spartina-technology.github.io/spartina-tech-preview/cases
+- https://spartina-technology.github.io/spartina-tech-preview/labs
+- https://spartina-technology.github.io/spartina-tech-preview/team
+- https://spartina-technology.github.io/spartina-tech-preview/contact
+- https://spartina-technology.github.io/spartina-tech-preview/workplace
+- https://spartina-technology.github.io/spartina-tech-preview/industrial
+- https://spartina-technology.github.io/spartina-tech-preview/education
+- https://spartina-technology.github.io/spartina-tech-preview/visual-assets
+- https://spartina-technology.github.io/spartina-tech-preview/game-assets
+- https://spartina-technology.github.io/spartina-tech-preview/workflows
+- https://spartina-technology.github.io/spartina-tech-preview/solutions/enterprise-digitalization
+- https://spartina-technology.github.io/spartina-tech-preview/solutions/sales-growth
+- https://spartina-technology.github.io/spartina-tech-preview/solutions/commerce-distribution
+- https://spartina-technology.github.io/spartina-tech-preview/solutions/creative-marketing
+- https://spartina-technology.github.io/spartina-tech-preview/solutions/custom-development
+- https://spartina-technology.github.io/spartina-tech-preview/solutions/partnership-models
+- https://spartina-technology.github.io/spartina-tech-preview/brands/spartina-studio
+- https://spartina-technology.github.io/spartina-tech-preview/brands/games
+- https://spartina-technology.github.io/spartina-tech-preview/brands/digital-products
+- https://spartina-technology.github.io/spartina-tech-preview/brands/original-ip
+- https://spartina-technology.github.io/spartina-tech-preview/cases/manufacturing-trade
+- https://spartina-technology.github.io/spartina-tech-preview/cases/agriculture-retail
+- https://spartina-technology.github.io/spartina-tech-preview/cases/culture-tourism
+- https://spartina-technology.github.io/spartina-tech-preview/cases/cross-border-commerce
+- https://spartina-technology.github.io/spartina-tech-preview/cases/digital-entertainment
+- https://spartina-technology.github.io/spartina-tech-preview/cases/industrial-exploration
+- https://spartina-technology.github.io/spartina-tech-preview/labs/grass
+- https://spartina-technology.github.io/spartina-tech-preview/labs/forge
+- https://spartina-technology.github.io/spartina-tech-preview/labs/email-mcp
+- https://spartina-technology.github.io/spartina-tech-preview/labs/video-factory
+- https://spartina-technology.github.io/spartina-tech-preview/labs/generative-systems
+- https://spartina-technology.github.io/spartina-tech-preview/labs/infrastructure
+- https://spartina-technology.github.io/spartina-tech-preview/labs/publishing-mcp
 
 ## Canonical Routes (ZH)
 
-- https://www.spartina.tech/zh
-- https://www.spartina.tech/zh/solutions
-- https://www.spartina.tech/zh/brands
-- https://www.spartina.tech/zh/cases
-- https://www.spartina.tech/zh/labs
-- https://www.spartina.tech/zh/team
-- https://www.spartina.tech/zh/contact
-- https://www.spartina.tech/zh/workplace
-- https://www.spartina.tech/zh/industrial
-- https://www.spartina.tech/zh/education
-- https://www.spartina.tech/zh/visual-assets
-- https://www.spartina.tech/zh/game-assets
-- https://www.spartina.tech/zh/workflows
-- https://www.spartina.tech/zh/solutions/enterprise-digitalization
-- https://www.spartina.tech/zh/solutions/sales-growth
-- https://www.spartina.tech/zh/solutions/commerce-distribution
-- https://www.spartina.tech/zh/solutions/creative-marketing
-- https://www.spartina.tech/zh/solutions/custom-development
-- https://www.spartina.tech/zh/solutions/partnership-models
-- https://www.spartina.tech/zh/brands/spartina-studio
-- https://www.spartina.tech/zh/brands/games
-- https://www.spartina.tech/zh/brands/digital-products
-- https://www.spartina.tech/zh/brands/original-ip
-- https://www.spartina.tech/zh/cases/manufacturing-trade
-- https://www.spartina.tech/zh/cases/agriculture-retail
-- https://www.spartina.tech/zh/cases/culture-tourism
-- https://www.spartina.tech/zh/cases/cross-border-commerce
-- https://www.spartina.tech/zh/cases/digital-entertainment
-- https://www.spartina.tech/zh/cases/industrial-exploration
-- https://www.spartina.tech/zh/labs/grass
-- https://www.spartina.tech/zh/labs/forge
-- https://www.spartina.tech/zh/labs/email-mcp
-- https://www.spartina.tech/zh/labs/video-factory
-- https://www.spartina.tech/zh/labs/generative-systems
-- https://www.spartina.tech/zh/labs/infrastructure
-- https://www.spartina.tech/zh/labs/publishing-mcp
+- https://spartina-technology.github.io/spartina-tech-preview/zh
+- https://spartina-technology.github.io/spartina-tech-preview/zh/solutions
+- https://spartina-technology.github.io/spartina-tech-preview/zh/brands
+- https://spartina-technology.github.io/spartina-tech-preview/zh/cases
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs
+- https://spartina-technology.github.io/spartina-tech-preview/zh/team
+- https://spartina-technology.github.io/spartina-tech-preview/zh/contact
+- https://spartina-technology.github.io/spartina-tech-preview/zh/workplace
+- https://spartina-technology.github.io/spartina-tech-preview/zh/industrial
+- https://spartina-technology.github.io/spartina-tech-preview/zh/education
+- https://spartina-technology.github.io/spartina-tech-preview/zh/visual-assets
+- https://spartina-technology.github.io/spartina-tech-preview/zh/game-assets
+- https://spartina-technology.github.io/spartina-tech-preview/zh/workflows
+- https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/enterprise-digitalization
+- https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/sales-growth
+- https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/commerce-distribution
+- https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/creative-marketing
+- https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/custom-development
+- https://spartina-technology.github.io/spartina-tech-preview/zh/solutions/partnership-models
+- https://spartina-technology.github.io/spartina-tech-preview/zh/brands/spartina-studio
+- https://spartina-technology.github.io/spartina-tech-preview/zh/brands/games
+- https://spartina-technology.github.io/spartina-tech-preview/zh/brands/digital-products
+- https://spartina-technology.github.io/spartina-tech-preview/zh/brands/original-ip
+- https://spartina-technology.github.io/spartina-tech-preview/zh/cases/manufacturing-trade
+- https://spartina-technology.github.io/spartina-tech-preview/zh/cases/agriculture-retail
+- https://spartina-technology.github.io/spartina-tech-preview/zh/cases/culture-tourism
+- https://spartina-technology.github.io/spartina-tech-preview/zh/cases/cross-border-commerce
+- https://spartina-technology.github.io/spartina-tech-preview/zh/cases/digital-entertainment
+- https://spartina-technology.github.io/spartina-tech-preview/zh/cases/industrial-exploration
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs/grass
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs/forge
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs/email-mcp
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs/video-factory
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs/generative-systems
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs/infrastructure
+- https://spartina-technology.github.io/spartina-tech-preview/zh/labs/publishing-mcp
