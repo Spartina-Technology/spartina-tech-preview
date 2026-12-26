@@ -20,7 +20,6 @@ html[data-paper="forest"] .paper-variant-btn .paper-swatch-dot{background:#002fa
 .sunlit-backlink:active{transform:scale(.98)}
 .sunlit-header-link{display:none}
 @media (min-width:1280px){.sunlit-header-link{display:inline-flex}}
-@media (max-width:480px){.sunlit-header-link{display:inline-flex;min-height:30px;padding:0 .45rem;font-size:11px;gap:.15rem}header>div>a .truncate{font-size:.77rem;white-space:normal;line-height:1.08;overflow:visible}header>div>a:has(.truncate){gap:4px}header>div>a img{width:21px;height:21px}}
 :root{color-scheme:light;--blue:#243e9c}
 body{background:#faf9f4!important}
 html[data-paper=forest] h1 em.brush-accent{color:#1d3b2a}
@@ -31,12 +30,25 @@ html[data-paper=forest] h1 em.brush-accent{color:#1d3b2a}
 
 /* Keep the name readable without pushing the menu off the phone. */
 header>div>a:has(.truncate){flex-shrink:1}
-@media(max-width:382px){
-  header>div>a .truncate{font-size:.77rem;white-space:normal;line-height:1.08;overflow:visible}
-  header>div>a:has(.truncate){gap:4px}
+/* Let the available space beside the actions decide when to use just the logo.
+   The link keeps its localized accessible name in both layouts. */
+@media(max-width:480px){
+  .sunlit-header-link{display:inline-flex;min-height:36px;padding-inline:.4rem;font-size:11px;gap:.15rem}
+  header>div>a:has(>.truncate){flex:1 1 44px;gap:4px;container:preview-brand / inline-size}
   header>div>a img{width:21px;height:21px}
-  header>div{padding-inline:7px!important}
+  header>div>a .truncate{font-size:.77rem;white-space:normal;line-height:1.1;overflow:hidden}
   header>div>div:has(.paper-variant-btn){gap:2px}
+  header>div{padding-inline:7px!important}
+}
+@container preview-brand (max-width:96px){
+  header>div>a .truncate{display:none}
+  header>div>a img{width:32px;height:32px}
+}
+@supports not (container-type:inline-size){
+  @media(max-width:390px){
+    header>div>a .truncate{display:none}
+    header>div>a img{width:32px;height:32px}
+  }
 }
 @media(max-width:540px){
   main .grid>article{min-inline-size:0;overflow-wrap:anywhere}
