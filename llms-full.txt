@@ -358,11 +358,11 @@
 - ZH URL: https://spartina-technology.github.io/spartina-tech-preview/zh/labs/infrastructure
 - Maturity: Checkout and digital access / 订单结算与下载权限
 - Problem (EN): When an order completes, how does Studio know which file the buyer can access?
-- Problem (ZH): 下单后，Studio 如何判断买家可以下载哪份文件？
-- Description (EN): Shopify handles checkout. Studio uses Neon Postgres to keep track of order details and access to digital products. The team is still testing how new capacity handles interruptions.
-- Description (ZH): Shopify 负责结算，Studio 用 Neon Postgres 记录订单和数字商品的下载权限。团队仍在测试新增算力遇到中断时的表现。
-- Capabilities (EN): Separate storage for original files and previews; Shopify checkout with order and access records in Neon Postgres; Tests of failover between compute nodes, with separate access controls; Checks for private data and missing assets before a site export
-- Capabilities (ZH): 分开保存原文件与预览图；Shopify 负责结算，Neon Postgres 保存订单与权限记录；测试计算节点之间的故障切换，并分别管理访问权限；导出网站前检查隐私信息和缺失的素材
+- Problem (ZH): 订单完成后，Studio 如何判断买家可以下载哪份文件？
+- Description (EN): Shopify handles checkout. Studio keeps the preview and the original in separate storage. It records orders and access to digital products in Neon Postgres.
+- Description (ZH): Shopify 负责结算。Studio 分开保存预览图和原图，并在 Neon Postgres 中记录订单与数字商品的下载权限。
+- Capabilities (EN): Separate storage for original files and previews; Shopify checkout with order and access records in Neon Postgres; The team is still testing failover between compute nodes with separate access controls; Checks for private data and missing assets before a site export
+- Capabilities (ZH): 分开保存原文件与预览图；Shopify 负责结算，Neon Postgres 保存订单与权限记录；团队仍在测试计算节点之间的故障切换，并分别管理访问权限；导出网站前检查隐私信息和缺失的素材
 
 ### Universal Publishing MCP / Universal Publishing MCP 统一发布网关 (`publishing-mcp`)
 - EN URL: https://spartina-technology.github.io/spartina-tech-preview/labs/publishing-mcp
