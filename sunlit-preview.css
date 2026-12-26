@@ -20,6 +20,7 @@ html[data-paper="forest"] .paper-variant-btn .paper-swatch-dot{background:#002fa
 .sunlit-backlink:active{transform:scale(.98)}
 .sunlit-header-link{display:none}
 @media (min-width:1280px){.sunlit-header-link{display:inline-flex}}
+@media (max-width:480px){.sunlit-header-link{display:inline-flex;min-height:30px;padding:0 .45rem;font-size:11px;gap:.15rem}header>div>a .truncate{font-size:.77rem;white-space:normal;line-height:1.08;overflow:visible}header>div>a:has(.truncate){gap:4px}header>div>a img{width:21px;height:21px}}
 :root{color-scheme:light;--blue:#243e9c}
 body{background:#faf9f4!important}
 html[data-paper=forest] h1 em.brush-accent{color:#1d3b2a}
