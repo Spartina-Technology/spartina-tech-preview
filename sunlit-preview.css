@@ -58,3 +58,13 @@ header>div>a:has(.truncate){flex-shrink:1}
   main :is(a,button){max-width:100%;white-space:normal;overflow-wrap:anywhere}
   footer .sunlit-footer-links{justify-content:flex-start}
 }
+
+#advisor-portfolio{scroll-margin-block-start:35vh;min-height:44px;align-items:center}
+#advisor-portfolio:target{outline:3px solid #243e9c;outline-offset:4px}
+@media(min-width:1280px){
+  header[data-site-header]>div{gap:10px;padding-inline:24px}
+  header[data-site-header]>div>nav{gap:6px}
+}
+@media(max-width:639px){
+  main div:has(>div.h-64>picture>img[src*="/images/team/"]){align-self:center;max-width:100%}
+}
