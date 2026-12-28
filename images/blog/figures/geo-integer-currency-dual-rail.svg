@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 720" width="1160" height="720" role="img" aria-labelledby="geo-currency-dual-rail-title geo-currency-dual-rail-desc">
+  <title id="geo-currency-dual-rail-title">Geo-IP 6-Market Integer-Cent Pricing and Platform-Independent Dual-Rail Checkout</title>
+  <desc id="geo-currency-dual-rail-desc">Architecture of 6-market Geo-IP resolution, BigInt integer basis-point currency conversion across 2-decimal and 0-decimal currencies, dual-rail payment orchestration, and signed-webhook entitlement snapshots.</desc>
+  <defs>
+    <style>
+      .font-ui { font-family: "Inter", "DejaVu Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", "DejaVu Sans Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .title { font-size: 20px; font-weight: 700; fill: #0f172a; letter-spacing: -0.02em; }
+      .subtitle { font-size: 12.5px; font-weight: 400; fill: #475569; }
+      .lane-label { font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; fill: #2f4738; }
+      .lane-label-warm { font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; fill: #b45b28; }
+      .lane-label-slate { font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; fill: #334155; }
+      .card-title { font-size: 13.2px; font-weight: 700; fill: #0f172a; }
+      .card-body { font-size: 11.2px; font-weight: 400; fill: #334155; }
+      .card-meta { font-size: 10.2px; font-weight: 600; fill: #2f4738; }
+      .card-meta-warm { font-size: 10.2px; font-weight: 600; fill: #b45b28; }
+      .card-meta-red { font-size: 10.2px; font-weight: 600; fill: #9f2d27; }
+      .badge-num { font-size: 10px; font-weight: 700; fill: #ffffff; }
+      .edge-label { font-size: 10.2px; font-weight: 600; fill: #2f4738; }
+      .edge-label-warm { font-size: 10.2px; font-weight: 600; fill: #b45b28; }
+      .edge-label-slate { font-size: 10.2px; font-weight: 600; fill: #475569; }
+      .legend-text { font-size: 10.8px; font-weight: 500; fill: #475569; }
+      .metric-label { font-size: 10px; font-weight: 600; fill: #475569; }
+    </style>
+    <filter id="soft-shadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrow-forest" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2f4738"/>
+    </marker>
+    <marker id="arrow-warm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d37942"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#b43c35"/>
+    </marker>
+  </defs>
+
+  <!-- Sunlit-paper canvas -->
+  <rect x="0" y="0" width="1160" height="720" fill="#fafaf8"/>
+  <rect x="1" y="1" width="1158" height="718" fill="none" stroke="#e2e7e0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="font-ui title">Geo-IP 6-Market Integer-Cent Pricing &amp; Platform-Independent Dual-Rail Checkout</text>
+  <text x="32" y="59" class="font-ui subtitle">Deterministic BigInt pricing keeps SSR and hydration byte-identical while dual-rail payment routing and signed webhooks protect settlement integrity.</text>
+
+  <rect x="28" y="78" width="1104" height="174" rx="12" fill="#fdfdfb" stroke="#d5dfd5" stroke-width="1.4"/>
+  <text x="46" y="101" class="font-ui lane-label">Lane A · Geo-IP 6-Market Resolution &amp; BigInt Integer-Cent Conversion</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="46" y="114" width="336" height="122" rx="10" fill="#ffffff" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="58" y="125" width="30" height="20" rx="5" fill="#2f4738"/>
+  <text x="73.0" y="138.5" text-anchor="middle" class="font-mono badge-num">01</text>
+  <text x="97" y="139.5" class="font-ui card-title">Deterministic Market Priority</text>
+  <text x="60" y="163" class="font-ui card-body">1. Explicit ?market=EU|AE|JP query override</text>
+  <text x="60" y="181.5" class="font-ui card-body">2. Persistent Cookie (spartina_market, 30d)</text>
+  <text x="60" y="200.0" class="font-ui card-body">3. Edge Geo-IP header -&gt; US USD fallback</text>
+  <text x="60" y="224" class="font-mono card-meta">Zero server/client hydration mismatch</text>
+  <line x1="382" y1="175" x2="432" y2="175" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <text x="407" y="165" text-anchor="middle" class="font-mono edge-label">Market</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="436" y="114" width="344" height="122" rx="10" fill="#ffffff" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="448" y="125" width="30" height="20" rx="5" fill="#2f4738"/>
+  <text x="463.0" y="138.5" text-anchor="middle" class="font-mono badge-num">02</text>
+  <text x="487" y="139.5" class="font-ui card-title">BigInt Basis-Point Engine</text>
+  <text x="450" y="163" class="font-ui card-body">• Canonical catalog stored in integer USD cents</text>
+  <text x="450" y="181.5" class="font-ui card-body">• 2-dec (USD/EUR/GBP/AED/SAR): (c*bps+5000)/1e4</text>
+  <text x="450" y="200.0" class="font-ui card-body">• 0-dec (JPY): (c*bps+500000)/1e6 half-up</text>
+  <text x="450" y="224" class="font-mono card-meta">Zero IEEE-754 float or Intl variance</text>
+  <line x1="780" y1="175" x2="824" y2="175" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <text x="802" y="165" text-anchor="middle" class="font-mono edge-label">Quote</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="828" y="114" width="286" height="122" rx="10" fill="#ffffff" stroke="#d37942" stroke-width="1.5"/>
+  </g>
+  <rect x="840" y="125" width="30" height="20" rx="5" fill="#d37942"/>
+  <text x="855.0" y="138.5" text-anchor="middle" class="font-mono badge-num">03</text>
+  <text x="879" y="139.5" class="font-ui card-title">Regional Tax &amp; Floor Guard</text>
+  <text x="842" y="163" class="font-ui card-body">• Market VAT/GST &amp; shipping disclosure</text>
+  <text x="842" y="181.5" class="font-ui card-body">• Respectful regional catalog filter</text>
+  <text x="842" y="200.0" class="font-ui card-body">• Zero-loss minimum checkout floor check</text>
+  <text x="842" y="224" class="font-mono card-meta-warm">Server re-computes every cart line</text>
+  <line x1="590" y1="252" x2="590" y2="288" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <text x="602" y="275" class="font-mono edge-label">Server-Priced Intent -> Payment Rail Router</text>
+  <rect x="28" y="292" width="1104" height="174" rx="12" fill="#fdfdfb" stroke="#e4cbb8" stroke-width="1.4"/>
+  <text x="46" y="315" class="font-ui lane-label-warm">Lane B · Platform-Independent Dual-Rail Payment Orchestration</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="46" y="328" width="336" height="122" rx="10" fill="#ffffff" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="58" y="339" width="30" height="20" rx="5" fill="#2f4738"/>
+  <text x="73.0" y="352.5" text-anchor="middle" class="font-mono badge-num">R1</text>
+  <text x="97" y="353.5" class="font-ui card-title">Primary Direct Checkout Rail</text>
+  <text x="60" y="377" class="font-ui card-body">• Cards, Apple Pay, Google Pay, PayPal/Venmo</text>
+  <text x="60" y="395.5" class="font-ui card-body">• Readiness enum: NOT_CONFIGURED / SANDBOX /</text>
+  <text x="60" y="414.0" class="font-ui card-body">  LIVE_READY checked before button render</text>
+  <text x="60" y="438" class="font-mono card-meta">Zero dead checkout buttons in production</text>
+  <line x1="382" y1="389" x2="432" y2="389" stroke="#d37942" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arrow-warm)"/>
+  <text x="407" y="379" text-anchor="middle" class="font-mono edge-label-warm">Fallback</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="436" y="328" width="336" height="122" rx="10" fill="#ffffff" stroke="#d37942" stroke-width="1.5"/>
+  </g>
+  <rect x="448" y="339" width="30" height="20" rx="5" fill="#d37942"/>
+  <text x="463.0" y="352.5" text-anchor="middle" class="font-mono badge-num">R2</text>
+  <text x="487" y="353.5" class="font-ui card-title">Backup MoR &amp; Storefront Rail</text>
+  <text x="450" y="377" class="font-ui card-body">• Optional digital MoR / multi-currency hook</text>
+  <text x="450" y="395.5" class="font-ui card-body">• Preserved Shopify backup channel when active</text>
+  <text x="450" y="414.0" class="font-ui card-body">• Decouples catalog UX from single gateway</text>
+  <text x="450" y="438" class="font-mono card-meta-warm">Avoids platform lock-in or single outage</text>
+  <line x1="772" y1="389" x2="820" y2="389" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <text x="796" y="379" text-anchor="middle" class="font-mono edge-label">Verify</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="824" y="328" width="290" height="122" rx="10" fill="#ffffff" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="836" y="339" width="30" height="20" rx="5" fill="#2f4738"/>
+  <text x="851.0" y="352.5" text-anchor="middle" class="font-mono badge-num">WH</text>
+  <text x="875" y="353.5" class="font-ui card-title">Signed Webhook &amp; Dedupe</text>
+  <text x="838" y="377" class="font-ui card-body">• Verify HMAC / provider signature first</text>
+  <text x="838" y="395.5" class="font-ui card-body">• Dedupe on provider_event_id in Postgres</text>
+  <text x="838" y="414.0" class="font-ui card-body">• Reject mismatched amount or currency</text>
+  <text x="838" y="438" class="font-mono card-meta">Never trust client redirect ?paid=1</text>
+  <line x1="590" y1="466" x2="590" y2="502" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <text x="602" y="489" class="font-mono edge-label">Verified Capture -> Immutable Order &amp; Entitlement Snapshot</text>
+  <rect x="28" y="506" width="1104" height="168" rx="12" fill="#fdfdfb" stroke="#d5dfd5" stroke-width="1.4"/>
+  <text x="46" y="529" class="font-ui lane-label">Lane C · Neon Postgres Entitlement Ledger &amp; Fulfillment Verification</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="46" y="542" width="514" height="118" rx="10" fill="#f2f7f3" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="58" y="553" width="30" height="20" rx="5" fill="#2f4738"/>
+  <text x="73.0" y="566.5" text-anchor="middle" class="font-mono badge-num">DB</text>
+  <text x="97" y="567.5" class="font-ui card-title">Immutable Order &amp; Edition Snapshot</text>
+  <text x="60" y="591" class="font-ui card-body">• Locks exact SKU IDs, minor-unit totals, market &amp; edition list at capture</text>
+  <text x="60" y="609.5" class="font-ui card-body">• Future catalog edits or FX updates never mutate historical entitlements</text>
+  <text x="60" y="628.0" class="font-ui card-body">• Supports single items, bundles &amp; club memberships on one ledger</text>
+  <text x="60" y="648" class="font-mono card-meta">Audit-ready integer cents · Zero rounding drift</text>
+  <line x1="560" y1="601" x2="612" y2="601" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <text x="586" y="591" text-anchor="middle" class="font-mono edge-label">Grant</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="616" y="542" width="498" height="118" rx="10" fill="#f2f7f3" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="628" y="553" width="40" height="20" rx="5" fill="#2f4738"/>
+  <text x="648.0" y="566.5" text-anchor="middle" class="font-mono badge-num">DLV</text>
+  <text x="677" y="567.5" class="font-ui card-title">Signed Download &amp; Transactional Receipt</text>
+  <text x="630" y="591" class="font-ui card-body">• Verifies order_id + paid_status + edition_id before streaming master</text>
+  <text x="630" y="609.5" class="font-ui card-body">• Returns 503 on storage outage so retries reuse receipt cleanly</text>
+  <text x="630" y="628.0" class="font-ui card-body">• Dispatches implicit-TLS receipt email with SHA-256 verified files</text>
+  <text x="630" y="648" class="font-mono card-meta">Separated completely from B2B outreach queues</text>
+
+  <!-- Footer legend -->
+  <line x1="34" y1="696" x2="66" y2="696" stroke="#2f4738" stroke-width="2" marker-end="url(#arrow-forest)"/>
+  <text x="76" y="700" class="font-ui legend-text">Server-priced checkout &amp; verified entitlement flow</text>
+
+  <line x1="395" y1="696" x2="427" y2="696" stroke="#d37942" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrow-warm)"/>
+  <text x="437" y="700" class="font-ui legend-text">Failover payment rail &amp; readiness guard</text>
+
+  <text x="1128" y="700" text-anchor="end" class="font-mono legend-text">Spartina Engineering · Headless Micro-Commerce</text>
+</svg>

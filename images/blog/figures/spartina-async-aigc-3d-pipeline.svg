@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 720" width="1160" height="720" role="img" aria-labelledby="spartina-aigc-title spartina-aigc-desc">
+  <title id="spartina-aigc-title">Spartina Studio Serverless-to-Multi-GPU Async AIGC and glTF 2.0 3D Commerce Pipeline</title>
+  <desc id="spartina-aigc-desc">Example workflow: the storefront saves a render job, returns a job ID and checks the order before releasing the file. The submission or download can still time out.</desc>
+  <defs>
+    <style>
+      .font-ui { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 20px; font-weight: 700; fill: #0f172a; letter-spacing: -0.02em; }
+      .subtitle { font-size: 12.5px; font-weight: 400; fill: #475569; }
+      .lane-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; fill: #2f4738; }
+      .lane-label-warm { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; fill: #b45b28; }
+      .card-title { font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+      .card-body { font-size: 11.5px; font-weight: 400; fill: #334155; }
+      .card-meta { font-size: 10.5px; font-weight: 600; fill: #2f4738; }
+      .badge-num { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+      .edge-label { font-size: 10.5px; font-weight: 600; fill: #334155; }
+      .edge-label-warm { font-size: 10.5px; font-weight: 600; fill: #b45b28; }
+      .legend-text { font-size: 11px; font-weight: 500; fill: #475569; }
+    </style>
+    <filter id="soft-shadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrow-forest" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2f4738"/>
+    </marker>
+    <marker id="arrow-warm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d37942"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Sunlit-paper canvas -->
+  <rect x="0" y="0" width="1160" height="720" fill="#fafaf8"/>
+  <rect x="1" y="1" width="1158" height="718" fill="none" stroke="#e2e7e0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="font-ui title">Spartina Studio — Serverless-to-Multi-GPU Async AIGC &amp; glTF 2.0 3D Commerce Pipeline</text>
+  <text x="32" y="59" class="font-ui subtitle">In this example, the service saves the job before it replies. Submitting the job or fetching the result can still time out.</text>
+
+  <!-- Lane A: Storefront and job submission -->
+  <rect x="28" y="80" width="1104" height="168" rx="12" fill="#fdfdfb" stroke="#d5dfd5" stroke-width="1.4"/>
+  <text x="46" y="103" class="font-ui lane-label">Lane A · Storefront &amp; job submission</text>
+
+  <!-- Node 01 -->
+  <g filter="url(#soft-shadow)">
+    <rect x="46" y="118" width="318" height="112" rx="10" fill="#ffffff" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="58" y="128" width="28" height="20" rx="5" fill="#2f4738"/>
+  <text x="72" y="142" text-anchor="middle" class="font-mono badge-num">01</text>
+  <text x="96" y="143" class="font-ui card-title">Global Edge Storefront (Next.js)</text>
+  <text x="58" y="166" class="font-ui card-body">• /customize — 21-Flagship WebGL / glTF 2.0 3D</text>
+  <text x="58" y="185" class="font-ui card-body">• /aigc — Zero-Watermark 4K AI Atelier V7.0</text>
+  <text x="58" y="204" class="font-ui card-body">• /wallpapers — Curated 4K Digital Art Gallery</text>
+  <text x="58" y="222" class="font-mono card-meta">Print-safe UV camera keep-out masks on client GPU</text>
+
+  <!-- Arrow 01 -> 02 -->
+  <line x1="364" y1="174" x2="418" y2="174" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <text x="391" y="165" text-anchor="middle" class="font-mono edge-label">POST</text>
+
+  <!-- Node 02 -->
+  <g filter="url(#soft-shadow)">
+    <rect x="422" y="118" width="316" height="112" rx="10" fill="#fbf7ed" stroke="#c8a96e" stroke-width="1.5"/>
+  </g>
+  <rect x="434" y="128" width="28" height="20" rx="5" fill="#d37942"/>
+  <text x="448" y="142" text-anchor="middle" class="font-mono badge-num">02</text>
+  <text x="472" y="143" class="font-ui card-title">Async Job Receipt (202 Accepted)</text>
+  <text x="434" y="166" class="font-ui card-body">• Return the job ID and status token</text>
+  <text x="434" y="185" class="font-ui card-body">• Run the render outside the HTTP request</text>
+  <text x="434" y="204" class="font-ui card-body">• Check progress using the job ID</text>
+  <text x="434" y="222" class="font-mono card-meta">Retry with the same key to find the job</text>
+
+  <!-- Arrow 02 -> 03 -->
+  <line x1="738" y1="174" x2="792" y2="174" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <text x="765" y="165" text-anchor="middle" class="font-mono edge-label">TLS 1.3</text>
+
+  <!-- Node 03 -->
+  <g filter="url(#soft-shadow)">
+    <rect x="796" y="118" width="318" height="112" rx="10" fill="#f2f7f3" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="808" y="128" width="28" height="20" rx="5" fill="#2f4738"/>
+  <text x="822" y="142" text-anchor="middle" class="font-mono badge-num">03</text>
+  <text x="846" y="143" class="font-ui card-title">Overseas TLS 1.3 Gateway</text>
+  <text x="808" y="166" class="font-ui card-body">• Encrypted edge-to-cluster dispatch &amp; health checks</text>
+  <text x="808" y="185" class="font-ui card-body">• Automatic cross-node failover on queue saturation</text>
+  <text x="808" y="204" class="font-ui card-body">• Zero public cluster hostnames or LAN exposure</text>
+  <text x="808" y="222" class="font-mono card-meta">Bearer auth · rate budget · fail-closed ingress</text>
+
+  <!-- Connector Lane A -> Lane B -->
+  <path d="M 955 230 L 955 260 L 580 260 L 580 282" fill="none" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <rect x="652" y="249" width="218" height="20" rx="10" fill="#edf3ee" stroke="#c3d4c7" stroke-width="1"/>
+  <text x="761" y="263" text-anchor="middle" class="font-mono edge-label">Dispatched Job Envelope + Lease</text>
+
+  <!-- LANE B: Multi-GPU Heterogeneous Compute Cluster -->
+  <rect x="28" y="286" width="1104" height="198" rx="12" fill="#f4f7f3" stroke="#2f4738" stroke-width="1.6"/>
+  <text x="46" y="309" class="font-ui lane-label">Lane B · Multi-GPU Heterogeneous Compute Cluster (Atomic Device Leasing)</text>
+
+  <!-- Sub-pool B1: Interactive Forge & Image Pool -->
+  <g filter="url(#soft-shadow)">
+    <rect x="46" y="322" width="516" height="104" rx="10" fill="#ffffff" stroke="#3d5a4a" stroke-width="1.4"/>
+  </g>
+  <rect x="58" y="332" width="110" height="20" rx="5" fill="#2f4738"/>
+  <text x="113" y="346" text-anchor="middle" class="font-mono badge-num">INTERACTIVE</text>
+  <text x="178" y="347" class="font-ui card-title">Forge Orchestration &amp; Image Lane</text>
+  <text x="58" y="369" class="font-ui card-body">• Qualified Diffusion &amp; Image Synthesis · Editorial Styling &amp; Fast Drafts</text>
+  <text x="58" y="388" class="font-ui card-body">• Photo Edit &amp; Fuse remixing + 1-click prompt enhancement</text>
+  <text x="58" y="408" class="font-mono card-meta">Interactive SLA priority · Dedicated warm VRAM slots · Zero-watermark WebP preview</text>
+
+  <!-- Sub-pool B2: Isolated Video Factory & 3D Lane -->
+  <g filter="url(#soft-shadow)">
+    <rect x="598" y="322" width="516" height="104" rx="10" fill="#ffffff" stroke="#b45b28" stroke-width="1.4"/>
+  </g>
+  <rect x="610" y="332" width="110" height="20" rx="5" fill="#d37942"/>
+  <text x="665" y="346" text-anchor="middle" class="font-mono badge-num">VIDEO + 3D</text>
+  <text x="730" y="347" class="font-ui card-title">Isolated Motion, 3D UV &amp; Upscale Lane</text>
+  <text x="610" y="369" class="font-ui card-body">• Two-Pass HD Motion Synthesis · Synchronized Stereo Audio-Video Mastering</text>
+  <text x="610" y="388" class="font-ui card-body">• 4× Super-Resolution · BiRefNet Depth Masking · glTF 2.0 UV Exports</text>
+  <text x="610" y="408" class="font-mono card-meta">Physical GPU isolation from interactive lanes · FFmpeg NVENC 1080p (-14 LUFS)</text>
+
+  <!-- Bidirectional failover indicator between B1 and B2 -->
+  <line x1="562" y1="374" x2="594" y2="374" stroke="#475569" stroke-width="1.6" stroke-dasharray="4 3" marker-start="url(#arrow-slate)" marker-end="url(#arrow-slate)"/>
+
+  <!-- Arbiter strip -->
+  <rect x="46" y="438" width="1068" height="34" rx="8" fill="#ffffff" stroke="#cbd6cb" stroke-width="1.2"/>
+  <text x="62" y="459" class="font-mono card-meta">ATOMIC GPU LEASE ARBITER:</text>
+  <text x="256" y="459" class="font-ui card-body">Assign GPUs to each queue, limit job duration and free GPU memory between jobs.</text>
+
+  <!-- Connector Lane B -> Lane C -->
+  <line x1="205" y1="484" x2="205" y2="514" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <text x="215" y="503" class="font-mono edge-label">Preview WebP + Vaulted 4K/glTF Master</text>
+
+  <!-- LANE C: Vaulted Masters, Entitlement Ledger & Transactional Fulfillment -->
+  <rect x="28" y="518" width="1104" height="156" rx="12" fill="#fdfdfb" stroke="#e4cbb8" stroke-width="1.4"/>
+  <text x="46" y="541" class="font-ui lane-label-warm">Lane C · Vaulted Masters, Entitlement Ledger &amp; Transactional Fulfillment</text>
+
+  <!-- Node 04 -->
+  <g filter="url(#soft-shadow)">
+    <rect x="46" y="554" width="318" height="106" rx="10" fill="#ffffff" stroke="#d37942" stroke-width="1.5"/>
+  </g>
+  <rect x="58" y="564" width="28" height="20" rx="5" fill="#d37942"/>
+  <text x="72" y="578" text-anchor="middle" class="font-mono badge-num">04</text>
+  <text x="96" y="579" class="font-ui card-title">Preview / Private Master Split</text>
+  <text x="58" y="602" class="font-ui card-body">• Public CDN serves clean zero-watermark WebP</text>
+  <text x="58" y="621" class="font-ui card-body">• 4K Super-Res, 1080p MP4 &amp; .glb stay vaulted</text>
+  <text x="58" y="641" class="font-mono card-meta">Zero public master URLs until ledger verification</text>
+
+  <!-- Arrow 04 -> 05 (dashed warm unlock gate) -->
+  <line x1="364" y1="607" x2="418" y2="607" stroke="#d37942" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arrow-warm)"/>
+  <text x="391" y="598" text-anchor="middle" class="font-mono edge-label-warm">Verify</text>
+
+  <!-- Node 05 -->
+  <g filter="url(#soft-shadow)">
+    <rect x="422" y="554" width="316" height="106" rx="10" fill="#ffffff" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="434" y="564" width="28" height="20" rx="5" fill="#2f4738"/>
+  <text x="448" y="578" text-anchor="middle" class="font-mono badge-num">05</text>
+  <text x="472" y="579" class="font-ui card-title">Neon Postgres &amp; Shopify Headless</text>
+  <text x="434" y="602" class="font-ui card-body">• Passwordless entitlement ledger (integer cents)</text>
+  <text x="434" y="621" class="font-ui card-body">• Storefront GraphQL + live Studio checkout rails</text>
+  <text x="434" y="641" class="font-mono card-meta">Server-priced order kinds · Zero client price trust</text>
+
+  <!-- Arrow 05 -> 06 -->
+  <line x1="738" y1="607" x2="792" y2="607" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <text x="765" y="598" text-anchor="middle" class="font-mono edge-label">Unlock</text>
+
+  <!-- Node 06 -->
+  <g filter="url(#soft-shadow)">
+    <rect x="796" y="554" width="318" height="106" rx="10" fill="#f2f7f3" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="808" y="564" width="28" height="20" rx="5" fill="#2f4738"/>
+  <text x="822" y="578" text-anchor="middle" class="font-mono badge-num">06</text>
+  <text x="846" y="579" class="font-ui card-title">@spartina.tech SMTPS Delivery</text>
+  <text x="808" y="602" class="font-ui card-body">• Implicit-TLS transactional receipts &amp; HD links</text>
+  <text x="808" y="621" class="font-ui card-body">• Source-specific usage-rights summary per asset</text>
+  <text x="808" y="641" class="font-mono card-meta">Isolated from approval-gated B2B outreach locks</text>
+
+  <!-- Legend -->
+  <line x1="34" y1="696" x2="66" y2="696" stroke="#2f4738" stroke-width="2" marker-end="url(#arrow-forest)"/>
+  <text x="76" y="700" class="font-ui legend-text">Example job and delivery flow</text>
+
+  <line x1="330" y1="696" x2="362" y2="696" stroke="#d37942" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrow-warm)"/>
+  <text x="372" y="700" class="font-ui legend-text">Entitlement-gated private master release</text>
+
+  <text x="1128" y="700" text-anchor="end" class="font-mono legend-text">Spartina Technology · Public Reference Architecture (Zero Private IPs)</text>
+</svg>

@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 720" width="1160" height="720" role="img" aria-labelledby="vram-ios-packaging-title vram-ios-packaging-desc">
+  <title id="vram-ios-packaging-title">24 GB VRAM Anti-Drift Lifecycle and Cross-Platform iOS Depth and Live Photo Contract</title>
+  <desc id="vram-ios-packaging-desc">Side-by-side comparison of drifting vs anti-drift 24 GB VRAM allocation across consecutive jobs, paired with iOS Lock-Screen top-28 percent clock-safe geometry, opaque Display-P3 JPEG encoding, and Live Photo UUID pairing.</desc>
+  <defs>
+    <style>
+      .font-ui { font-family: "Inter", "DejaVu Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", "DejaVu Sans Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .title { font-size: 20px; font-weight: 700; fill: #0f172a; letter-spacing: -0.02em; }
+      .subtitle { font-size: 12.5px; font-weight: 400; fill: #475569; }
+      .lane-label { font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; fill: #2f4738; }
+      .lane-label-warm { font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; fill: #b45b28; }
+      .lane-label-slate { font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; fill: #334155; }
+      .card-title { font-size: 13.2px; font-weight: 700; fill: #0f172a; }
+      .card-body { font-size: 11.2px; font-weight: 400; fill: #334155; }
+      .card-meta { font-size: 10.2px; font-weight: 600; fill: #2f4738; }
+      .card-meta-warm { font-size: 10.2px; font-weight: 600; fill: #b45b28; }
+      .card-meta-red { font-size: 10.2px; font-weight: 600; fill: #9f2d27; }
+      .badge-num { font-size: 10px; font-weight: 700; fill: #ffffff; }
+      .edge-label { font-size: 10.2px; font-weight: 600; fill: #2f4738; }
+      .edge-label-warm { font-size: 10.2px; font-weight: 600; fill: #b45b28; }
+      .edge-label-slate { font-size: 10.2px; font-weight: 600; fill: #475569; }
+      .legend-text { font-size: 10.8px; font-weight: 500; fill: #475569; }
+      .metric-label { font-size: 10px; font-weight: 600; fill: #475569; }
+    </style>
+    <filter id="soft-shadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrow-forest" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2f4738"/>
+    </marker>
+    <marker id="arrow-warm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d37942"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#b43c35"/>
+    </marker>
+  </defs>
+
+  <!-- Sunlit-paper canvas -->
+  <rect x="0" y="0" width="1160" height="720" fill="#fafaf8"/>
+  <rect x="1" y="1" width="1158" height="718" fill="none" stroke="#e2e7e0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="font-ui title">24 GB VRAM Anti-Drift Lifecycle &amp; Cross-Platform iOS Depth / Live Photo Contract</text>
+  <text x="32" y="59" class="font-ui subtitle">Left: deterministic stage offload keeps memory flat across batches. Right: exact container invariants required for iOS Depth Effect and Live Photos.</text>
+
+  <rect x="28" y="80" width="540" height="588" rx="12" fill="#fdfdfb" stroke="#d5dfd5" stroke-width="1.4"/>
+  <text x="48" y="104" class="font-ui lane-label">A · 24 GB VRAM Budget Across Consecutive Jobs</text>
+  <rect x="48" y="120" width="500" height="252" rx="10" fill="#ffffff" stroke="#dfe5de" stroke-width="1.2"/>
+  <text x="64" y="142" class="font-ui card-title">Illustrative Peak Reserved VRAM (24 GB Worker)</text>
+  <line x1="94" y1="168" x2="94" y2="332" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="94" y1="332" x2="526" y2="332" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="94" y1="180" x2="526" y2="180" stroke="#b43c35" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <text x="522" y="168" text-anchor="end" class="font-mono card-meta-red">24.0 GB Hardware Ceiling (CUDA OOM)</text>
+  <text x="86" y="184" text-anchor="end" class="font-mono metric-label">24 GB</text>
+  <text x="86" y="221" text-anchor="end" class="font-mono metric-label">18 GB</text>
+  <text x="86" y="258" text-anchor="end" class="font-mono metric-label">12 GB</text>
+  <text x="86" y="295" text-anchor="end" class="font-mono metric-label">6 GB</text>
+  <text x="86" y="335" text-anchor="end" class="font-mono metric-label">0 GB</text>
+  <line x1="94" y1="217" x2="526" y2="217" stroke="#edf1ec" stroke-width="1"/>
+  <line x1="94" y1="254" x2="526" y2="254" stroke="#edf1ec" stroke-width="1"/>
+  <line x1="94" y1="291" x2="526" y2="291" stroke="#edf1ec" stroke-width="1"/>
+  <text x="116" y="348" text-anchor="middle" class="font-mono metric-label">J1</text>
+  <text x="180" y="348" text-anchor="middle" class="font-mono metric-label">J3</text>
+  <text x="244" y="348" text-anchor="middle" class="font-mono metric-label">J5</text>
+  <text x="308" y="348" text-anchor="middle" class="font-mono metric-label">J7</text>
+  <text x="372" y="348" text-anchor="middle" class="font-mono metric-label">J9</text>
+  <text x="436" y="348" text-anchor="middle" class="font-mono metric-label">J12</text>
+  <text x="500" y="348" text-anchor="middle" class="font-mono metric-label">J20</text>
+  <polyline fill="none" stroke="#d37942" stroke-width="2.4" stroke-dasharray="6 3" points="116,232 148,224 180,214 212,205 244,195 276,187 308,180"/>
+  <circle cx="308" cy="180" r="5" fill="#b43c35"/>
+  <text x="320" y="198" class="font-mono card-meta-red">Naive: OOM @ Job 7</text>
+  <polyline fill="none" stroke="#2f4738" stroke-width="2.6" points="116,222 148,220 180,223 212,221 244,222 276,220 308,222 340,221 372,222 404,221 436,222 468,221 500,222"/>
+  <circle cx="500" cy="222" r="4" fill="#2f4738"/>
+  <text x="314" y="244" class="font-mono card-meta">Anti-Drift Lease: flat ~17.5 GB</text>
+  <text x="64" y="364" class="font-ui legend-text">Measure reserved vs allocated blocks on your driver &amp; PyTorch build.</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="48" y="388" width="500" height="124" rx="10" fill="#ffffff" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="60" y="399" width="40" height="20" rx="5" fill="#2f4738"/>
+  <text x="80.0" y="412.5" text-anchor="middle" class="font-mono badge-num">FIX</text>
+  <text x="109" y="413.5" class="font-ui card-title">3-Step Anti-Drift Discipline Between Stages</text>
+  <text x="62" y="437" class="font-ui card-body">1. Explicit model.to(&#x27;cpu&#x27;) + del tensor refs after Stage 1 latent</text>
+  <text x="62" y="455.5" class="font-ui card-body">2. gc.collect() -&gt; torch.cuda.empty_cache() -&gt; ipc_collect()</text>
+  <text x="62" y="474.0" class="font-ui card-body">3. Recycle worker subprocess every N=12 jobs if reserved &gt; 20 GB</text>
+  <text x="62" y="500" class="font-mono card-meta">Turns silent fragmentation into a deterministic ceiling</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="48" y="526" width="500" height="126" rx="10" fill="#fffcf9" stroke="#d37942" stroke-width="1.5"/>
+  </g>
+  <rect x="60" y="537" width="40" height="20" rx="5" fill="#d37942"/>
+  <text x="80.0" y="550.5" text-anchor="middle" class="font-mono badge-num">WHY</text>
+  <text x="109" y="551.5" class="font-ui card-title">Why Naive &#x27;Keep Models Hot&#x27; Fails at 24 GB</text>
+  <text x="62" y="575" class="font-ui card-body">• Diffusion UNet + Text Encoder + VAE + 4x Upscaler exceed 24 GB</text>
+  <text x="62" y="593.5" class="font-ui card-body">• Caching allocator keeps fragmented blocks after high-res tiles</text>
+  <text x="62" y="612.0" class="font-ui card-body">• One 3120px decode spikes reserved memory and stalls the queue</text>
+  <text x="62" y="640" class="font-mono card-meta-warm">Bounded stage offload beats unpredictable OOM crashes</text>
+  <rect x="592" y="80" width="540" height="588" rx="12" fill="#fdfdfb" stroke="#e4cbb8" stroke-width="1.4"/>
+  <text x="612" y="104" class="font-ui lane-label-warm">B · Cross-Platform iOS Depth &amp; Live Photo Contract</text>
+  <rect x="612" y="120" width="166" height="280" rx="24" fill="#18221e" stroke="#2f4738" stroke-width="2"/>
+  <rect x="622" y="132" width="146" height="256" rx="16" fill="#eef3ee"/>
+  <rect x="622" y="132" width="146" height="72" rx="14" fill="#dce7df" stroke="#2f4738" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="695" y="153" text-anchor="middle" class="font-mono card-meta">TOP 28% SAFE</text>
+  <text x="695" y="186" text-anchor="middle" class="font-ui" style="font-size:27px;font-weight:700;fill:#0f172a;">09:41</text>
+  <path d="M 642 388 L 642 244 Q 695 190 748 244 L 748 388 Z" fill="#2f4738" fill-opacity="0.22" stroke="#2f4738" stroke-width="1.6"/>
+  <text x="695" y="256" text-anchor="middle" class="font-ui card-title">Subject</text>
+  <text x="695" y="274" text-anchor="middle" class="font-ui" style="font-size:10.5px;fill:#334155;">Clean subject</text>
+  <text x="695" y="290" text-anchor="middle" class="font-ui" style="font-size:10.5px;fill:#334155;">overlaps lower</text>
+  <text x="695" y="306" text-anchor="middle" class="font-ui" style="font-size:10.5px;fill:#334155;">clock edge</text>
+  <rect x="636" y="346" width="118" height="28" rx="8" fill="#ffffff" stroke="#cbd6cb" stroke-width="1"/>
+  <text x="695" y="364" text-anchor="middle" class="font-mono card-meta">1440×3120 P3</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="794" y="120" width="318" height="134" rx="10" fill="#ffffff" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="806" y="131" width="30" height="20" rx="5" fill="#2f4738"/>
+  <text x="821.0" y="144.5" text-anchor="middle" class="font-mono badge-num">P3</text>
+  <text x="845" y="145.5" class="font-ui card-title">Opaque RGB JPEG (Zero Alpha)</text>
+  <text x="808" y="169" class="font-ui card-body">• Alpha channel disables iOS Depth</text>
+  <text x="808" y="187.5" class="font-ui card-body">• Flatten RGBA onto #0B0B0E matte</text>
+  <text x="808" y="206.0" class="font-ui card-body">• Tag ICC Display-P3 + Q94 4:4:4</text>
+  <text x="808" y="224.5" class="font-ui card-body">• Verify mode == RGB via Pillow</text>
+  <text x="808" y="242" class="font-mono card-meta">1440×3120 &amp; 1320×2868 masters</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="794" y="266" width="318" height="134" rx="10" fill="#ffffff" stroke="#d37942" stroke-width="1.5"/>
+  </g>
+  <rect x="806" y="277" width="40" height="20" rx="5" fill="#d37942"/>
+  <text x="826.0" y="290.5" text-anchor="middle" class="font-mono badge-num">UUID</text>
+  <text x="855" y="291.5" class="font-ui card-title">Live Photo Asset ID Pair</text>
+  <text x="808" y="315" class="font-ui card-body">• Still image: MakerApple[17] = UUID</text>
+  <text x="808" y="333.5" class="font-ui card-body">• Companion .mov QuickTime key:</text>
+  <text x="808" y="352.0" class="font-ui card-body">  quicktime.content.identifier</text>
+  <text x="808" y="370.5" class="font-ui card-body">• Mismatch imports as two files</text>
+  <text x="808" y="388" class="font-mono card-meta-warm">Verified by exiftool + ffprobe gate</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="612" y="418" width="500" height="234" rx="10" fill="#f2f7f3" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="624" y="429" width="40" height="20" rx="5" fill="#2f4738"/>
+  <text x="644.0" y="442.5" text-anchor="middle" class="font-mono badge-num">CHK</text>
+  <text x="673" y="443.5" class="font-ui card-title">Pre-Publish Packaging Verification Matrix (Automated)</text>
+  <text x="626" y="467" class="font-ui card-body">• Dimensions: exact 1440×3120 (Pro Max) / 1320×2868 RGB</text>
+  <text x="626" y="485.5" class="font-ui card-body">• Alpha check: image.mode == &#x27;RGB&#x27; and &#x27;A&#x27; not in bands</text>
+  <text x="626" y="504.0" class="font-ui card-body">• Color check: ICC profile declares Display P3 metadata</text>
+  <text x="626" y="522.5" class="font-ui card-body">• Clock band: top 28% Sobel edge density below threshold</text>
+  <text x="626" y="541.0" class="font-ui card-body">• Live UUID: still_uuid == mov_content_id (36-char exact)</text>
+  <text x="626" y="559.5" class="font-ui card-body">• Loop seam: frame[N]-&gt;frame[1] gray MAE &lt;= internal max</text>
+  <text x="626" y="578.0" class="font-ui card-body">• Cold-read QA: pixel review rejects text &amp; hand artifacts</text>
+  <text x="626" y="640" class="font-mono card-meta">Any failed check blocks CDN upload &amp; storefront SKU publish</text>
+
+  <!-- Footer legend -->
+  <line x1="34" y1="696" x2="66" y2="696" stroke="#2f4738" stroke-width="2" marker-end="url(#arrow-forest)"/>
+  <text x="76" y="700" class="font-ui legend-text">Bounded VRAM &amp; verified packaging invariant</text>
+
+  <line x1="395" y1="696" x2="427" y2="696" stroke="#d37942" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrow-warm)"/>
+  <text x="437" y="700" class="font-ui legend-text">Unbounded drift / metadata mismatch hazard</text>
+
+  <text x="1128" y="700" text-anchor="end" class="font-mono legend-text">Spartina Engineering · Diffusion Serving &amp; iOS Media</text>
+</svg>

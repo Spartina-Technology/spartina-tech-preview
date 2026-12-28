@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 720" width="1160" height="720" role="img" aria-labelledby="hetero-quant-title hetero-quant-desc">
+  <title id="hetero-quant-title">Heterogeneous Ampere and Volta Quantized 4-Stage Multimodal Digital Human Topology</title>
+  <desc id="hetero-quant-desc">Four-stage real-time multimodal digital human pipeline mapping 142.92 GiB of raw weights onto six mixed Ampere and Volta GPUs using PCI_BUS_ID ordering, streaming group-128 W4A16 and W8A16 quantization, tensor-parallel parity, and SDPA or FlashAttention-2 overrides.</desc>
+  <defs>
+    <style>
+      .font-ui { font-family: "Inter", "DejaVu Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", "DejaVu Sans Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .title { font-size: 20px; font-weight: 700; fill: #0f172a; letter-spacing: -0.02em; }
+      .subtitle { font-size: 12.5px; font-weight: 400; fill: #475569; }
+      .lane-label { font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; fill: #2f4738; }
+      .lane-label-warm { font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; fill: #b45b28; }
+      .card-title { font-size: 13.2px; font-weight: 700; fill: #0f172a; }
+      .card-body { font-size: 11.2px; font-weight: 400; fill: #334155; }
+      .card-meta { font-size: 10.2px; font-weight: 600; fill: #2f4738; }
+      .card-meta-warm { font-size: 10.2px; font-weight: 600; fill: #b45b28; }
+      .card-meta-red { font-size: 10.2px; font-weight: 600; fill: #9f2d27; }
+      .badge-num { font-size: 10px; font-weight: 700; fill: #ffffff; }
+      .edge-label { font-size: 10.2px; font-weight: 600; fill: #2f4738; }
+      .edge-label-warm { font-size: 10.2px; font-weight: 600; fill: #b45b28; }
+      .legend-text { font-size: 10.8px; font-weight: 500; fill: #475569; }
+    </style>
+    <filter id="soft-shadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrow-forest" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2f4738"/>
+    </marker>
+    <marker id="arrow-warm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d37942"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#b43c35"/>
+    </marker>
+  </defs>
+
+  <!-- Sunlit-paper canvas -->
+  <rect x="0" y="0" width="1160" height="720" fill="#fafaf8"/>
+  <rect x="1" y="1" width="1158" height="718" fill="none" stroke="#e2e7e0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="font-ui title">Heterogeneous Ampere &amp; Volta Quantization for 140+ GiB Real-Time Digital Humans</text>
+  <text x="32" y="59" class="font-ui subtitle">PCI_BUS_ID device pinning, Hopper FP8/FA3 bypass, streaming group-128 W4A16/W8A16 compression, and 4-stage TP=2 allocation across 160 GB mixed VRAM.</text>
+
+  <!-- Lane A: Kernel & Device Guards -->
+  <rect x="28" y="78" width="1104" height="172" rx="12" fill="#fdfdfb" stroke="#e4cbb8" stroke-width="1.4"/>
+  <text x="46" y="101" class="font-ui lane-label-warm">Lane A · Hardware Invariants &amp; Streaming Shard-by-Shard Quantization (CPU -&gt; Safetensors)</text>
+
+  <g filter="url(#soft-shadow)">
+    <rect x="46" y="114" width="328" height="120" rx="10" fill="#ffffff" stroke="#b43c35" stroke-width="1.5"/>
+  </g>
+  <rect x="58" y="125" width="38" height="20" rx="5" fill="#b43c35"/>
+  <text x="77" y="138.5" text-anchor="middle" class="font-mono badge-num">PCI</text>
+  <text x="105" y="139.5" class="font-ui card-title">PCI_BUS_ID vs FASTEST_FIRST Trap</text>
+  <text x="60" y="163" class="font-ui card-body">• Default FASTEST_FIRST reorders Ampere before Volta</text>
+  <text x="60" y="181.5" class="font-ui card-body">• Index 2 silently maps to 24 GB card instead of 32 GB</text>
+  <text x="60" y="200" class="font-ui card-body">• Pin CUDA_DEVICE_ORDER=PCI_BUS_ID in every launcher</text>
+  <text x="60" y="222" class="font-mono card-meta-red">Eliminates silent cross-architecture OOMs</text>
+
+  <line x1="374" y1="174" x2="414" y2="174" stroke="#d37942" stroke-width="1.8" marker-end="url(#arrow-warm)"/>
+  <text x="394" y="164" text-anchor="middle" class="font-mono edge-label-warm">Pin</text>
+
+  <g filter="url(#soft-shadow)">
+    <rect x="418" y="114" width="332" height="120" rx="10" fill="#ffffff" stroke="#d37942" stroke-width="1.5"/>
+  </g>
+  <rect x="430" y="125" width="38" height="20" rx="5" fill="#d37942"/>
+  <text x="449" y="138.5" text-anchor="middle" class="font-mono badge-num">QNT</text>
+  <text x="477" y="139.5" class="font-ui card-title">Hopper FP8 / FA3 Hardware Gate</text>
+  <text x="432" y="163" class="font-ui card-body">• torch._scaled_mm FP8 requires cc &gt;= 8.9 / 9.0</text>
+  <text x="432" y="181.5" class="font-ui card-body">• FlashAttention-3 fails on sm_86 and sm_70 kernels</text>
+  <text x="432" y="200" class="font-ui card-body">• Enforce fp8_gemm=false + SDPA/FA2 override cleanly</text>
+  <text x="432" y="222" class="font-mono card-meta-warm">Verified (1, 56, 32, 128) fp8=false fa3=false</text>
+
+  <line x1="750" y1="174" x2="790" y2="174" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <text x="770" y="164" text-anchor="middle" class="font-mono edge-label">Pack</text>
+
+  <g filter="url(#soft-shadow)">
+    <rect x="794" y="114" width="320" height="120" rx="10" fill="#ffffff" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="806" y="125" width="38" height="20" rx="5" fill="#2f4738"/>
+  <text x="825" y="138.5" text-anchor="middle" class="font-mono badge-num">G128</text>
+  <text x="853" y="139.5" class="font-ui card-title">Streaming Group-128 Weight Quant</text>
+  <text x="808" y="163" class="font-ui card-body">• W4A16 sym INT4: 3.88x (cos=0.99757, 2.64 ms)</text>
+  <text x="808" y="181.5" class="font-ui card-body">• W8A16 per-ch INT8: 2.00x (cos=0.99999, 1.50 ms)</text>
+  <text x="808" y="200" class="font-ui card-body">• Keep norms, adaln_proj, embed &amp; lm_head in FP16</text>
+  <text x="808" y="222" class="font-mono card-meta">TP=2 col/row parity error = 0.00195</text>
+
+  <!-- Lane B: 4-Stage Mixed-GPU Runtime Pipeline -->
+  <rect x="28" y="274" width="1104" height="204" rx="12" fill="#fdfdfb" stroke="#d5dfd5" stroke-width="1.4"/>
+  <text x="46" y="297" class="font-ui lane-label">Lane B · 4-Stage Quantized Runtime Pipeline Across 6 Mixed GPUs (160 GB VRAM, Zero Interference With Sibling GPUs)</text>
+
+  <!-- Stage 0 -->
+  <g filter="url(#soft-shadow)">
+    <rect x="46" y="312" width="234" height="148" rx="10" fill="#ffffff" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="58" y="323" width="34" height="20" rx="5" fill="#2f4738"/>
+  <text x="75" y="336.5" text-anchor="middle" class="font-mono badge-num">S0</text>
+  <text x="100" y="337.5" class="font-ui card-title">ASR Speech Ingress</text>
+  <text x="60" y="362" class="font-ui card-body">• 4.38 GiB raw -&gt; FP16 eager</text>
+  <text x="60" y="380.5" class="font-ui card-body">• 1x Volta 32 GB (sm_70)</text>
+  <text x="60" y="399" class="font-ui card-body">• Native FP16, ~2.2-4.4 GiB</text>
+  <text x="60" y="417.5" class="font-ui card-body">• Streams transcripts live</text>
+  <text x="60" y="444" class="font-mono card-meta">GPU 2 (PCI_BUS_ID) · TP=1</text>
+
+  <line x1="280" y1="386" x2="312" y2="386" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+
+  <!-- Stage 1 -->
+  <g filter="url(#soft-shadow)">
+    <rect x="316" y="312" width="256" height="148" rx="10" fill="#f2f7f3" stroke="#2f4738" stroke-width="1.6"/>
+  </g>
+  <rect x="328" y="323" width="34" height="20" rx="5" fill="#2f4738"/>
+  <text x="345" y="336.5" text-anchor="middle" class="font-mono badge-num">S1</text>
+  <text x="370" y="337.5" class="font-ui card-title">32B Multimodal Intent</text>
+  <text x="330" y="362" class="font-ui card-body">• 62.14 GiB -&gt; W4A16 ~16-18 GiB</text>
+  <text x="330" y="380.5" class="font-ui card-body">• 2x Ampere 24 GB (48 GB total)</text>
+  <text x="330" y="399" class="font-ui card-body">• 8 KV heads % TP=2 == 0 cleanly</text>
+  <text x="330" y="417.5" class="font-ui card-body">• ~15 GiB/GPU left for 16K-32K KV</text>
+  <text x="330" y="444" class="font-mono card-meta">GPUs 0,1 (sm_86) · TP=2 W4A16</text>
+
+  <line x1="572" y1="386" x2="604" y2="386" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+
+  <!-- Stage 2 -->
+  <g filter="url(#soft-shadow)">
+    <rect x="608" y="312" width="262" height="148" rx="10" fill="#f2f7f3" stroke="#d37942" stroke-width="1.7"/>
+  </g>
+  <rect x="620" y="323" width="34" height="20" rx="5" fill="#d37942"/>
+  <text x="637" y="336.5" text-anchor="middle" class="font-mono badge-num">S2</text>
+  <text x="662" y="337.5" class="font-ui card-title">50L DiT Realization + DMD</text>
+  <text x="622" y="362" class="font-ui card-body">• 61.73 GiB + 4-step DMD LoRA</text>
+  <text x="622" y="380.5" class="font-ui card-body">• W4A16 ~18 GiB or W8A16 ~32 GiB</text>
+  <text x="622" y="399" class="font-ui card-body">• 56 heads % TP=2 == 0 cleanly</text>
+  <text x="622" y="417.5" class="font-ui card-body">• Anchored KV reset: 10 / 20 / 21</text>
+  <text x="622" y="444" class="font-mono card-meta-warm">GPUs 3,5 (sm_86) · TP=2 SDPA</text>
+
+  <line x1="870" y1="386" x2="902" y2="386" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+
+  <!-- Stage 3 -->
+  <g filter="url(#soft-shadow)">
+    <rect x="906" y="312" width="208" height="148" rx="10" fill="#ffffff" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="918" y="323" width="34" height="20" rx="5" fill="#2f4738"/>
+  <text x="935" y="336.5" text-anchor="middle" class="font-mono badge-num">S3</text>
+  <text x="960" y="337.5" class="font-ui card-title">Video &amp; Audio VAE</text>
+  <text x="920" y="362" class="font-ui card-body">• 10.83 GiB -&gt; ~5.5-10.3 GiB</text>
+  <text x="920" y="380.5" class="font-ui card-body">• 1x Volta 32 GB (sm_70)</text>
+  <text x="920" y="399" class="font-ui card-body">• FP16 tiled video + FP32 audio</text>
+  <text x="920" y="417.5" class="font-ui card-body">• 576x768 @ 24fps (17f/708ms)</text>
+  <text x="920" y="444" class="font-mono card-meta">GPU 4 (PCI_BUS_ID) · TP=1</text>
+
+  <!-- Lane C: Measured Parity & Footprint Summary -->
+  <rect x="28" y="502" width="1104" height="170" rx="12" fill="#fdfdfb" stroke="#d5dfd5" stroke-width="1.4"/>
+  <text x="46" y="525" class="font-ui lane-label">Lane C · Measured Parity on Physical Ampere sm_86 FFN (14336 x 5376) &amp; Memory Budget Reduction</text>
+
+  <g filter="url(#soft-shadow)">
+    <rect x="46" y="538" width="340" height="118" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+  </g>
+  <text x="62" y="562" class="font-ui card-title">BF16 Reference Baseline</text>
+  <text x="62" y="584" class="font-ui card-body">• Single FFN projection weight: 147.0 MiB</text>
+  <text x="62" y="602.5" class="font-ui card-body">• Full raw checkpoint download: 142.92 GiB</text>
+  <text x="62" y="621" class="font-ui card-body">• Exceeds single-card 24 GB &amp; 32 GB VRAM</text>
+  <text x="62" y="643" class="font-mono card-meta">Requires FP8 Hopper on unmodified config</text>
+
+  <g filter="url(#soft-shadow)">
+    <rect x="408" y="538" width="346" height="118" rx="10" fill="#f2f7f3" stroke="#2f4738" stroke-width="1.6"/>
+  </g>
+  <text x="424" y="562" class="font-ui card-title">W4A16 Group-128 Symmetric INT4</text>
+  <text x="424" y="584" class="font-ui card-body">• Packed weight + FP16 scales: 37.9 MiB (3.88x)</text>
+  <text x="424" y="602.5" class="font-ui card-body">• Cosine similarity: 0.99757 | latency: 2.64 ms</text>
+  <text x="424" y="621" class="font-ui card-body">• TP=2 col/row split max delta: 0.00195</text>
+  <text x="424" y="643" class="font-mono card-meta">Fits 140+ GiB model in ~48-64 GiB runtime</text>
+
+  <g filter="url(#soft-shadow)">
+    <rect x="776" y="538" width="338" height="118" rx="10" fill="#ffffff" stroke="#d37942" stroke-width="1.5"/>
+  </g>
+  <text x="792" y="562" class="font-ui card-title">W8A16 Per-Channel INT8 Option</text>
+  <text x="792" y="584" class="font-ui card-body">• Weight + FP16 scales: 73.5 MiB (2.00x)</text>
+  <text x="792" y="602.5" class="font-ui card-body">• Cosine similarity: 0.99999 | latency: 1.50 ms</text>
+  <text x="792" y="621" class="font-ui card-body">• Max absolute error: 0.0015 on FFN output</text>
+  <text x="792" y="643" class="font-mono card-meta-warm">Drop-in precision tier for DiT backbone</text>
+
+  <!-- Footer Legend -->
+  <line x1="34" y1="696" x2="66" y2="696" stroke="#2f4738" stroke-width="2" marker-end="url(#arrow-forest)"/>
+  <text x="76" y="700" class="font-ui legend-text">Active quantized streaming datapath</text>
+  <line x1="345" y1="696" x2="377" y2="696" stroke="#d37942" stroke-width="2" marker-end="url(#arrow-warm)"/>
+  <text x="387" y="700" class="font-ui legend-text">Hardware constraint / precision gate</text>
+  <text x="1128" y="700" text-anchor="end" class="font-mono legend-text">Spartina Engineering · Heterogeneous Inference</text>
+</svg>

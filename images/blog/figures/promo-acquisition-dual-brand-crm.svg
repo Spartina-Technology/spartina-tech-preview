@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 720" width="1160" height="720" role="img" aria-labelledby="promo-dual-brand-crm-title promo-dual-brand-crm-desc">
+  <title id="promo-dual-brand-crm-title">Time-Bounded Promo Code Acquisition and Dual-Brand B2B and B2C CRM Loop</title>
+  <desc id="promo-dual-brand-crm-desc">Dual-track architecture connecting consumer 24-hour promo code redemption on studio.spartina.tech and enterprise B2B inquiry intake on www.spartina.tech into an isolated dual-brand CRM ledger.</desc>
+  <defs>
+    <style>
+      .font-ui { font-family: "Inter", "DejaVu Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", "DejaVu Sans Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .title { font-size: 20px; font-weight: 700; fill: #0f172a; letter-spacing: -0.02em; }
+      .subtitle { font-size: 12.5px; font-weight: 400; fill: #475569; }
+      .lane-label { font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; fill: #2f4738; }
+      .lane-label-warm { font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; fill: #b45b28; }
+      .lane-label-slate { font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; fill: #334155; }
+      .card-title { font-size: 13.2px; font-weight: 700; fill: #0f172a; }
+      .card-body { font-size: 11.2px; font-weight: 400; fill: #334155; }
+      .card-meta { font-size: 10.2px; font-weight: 600; fill: #2f4738; }
+      .card-meta-warm { font-size: 10.2px; font-weight: 600; fill: #b45b28; }
+      .card-meta-red { font-size: 10.2px; font-weight: 600; fill: #9f2d27; }
+      .badge-num { font-size: 10px; font-weight: 700; fill: #ffffff; }
+      .edge-label { font-size: 10.2px; font-weight: 600; fill: #2f4738; }
+      .edge-label-warm { font-size: 10.2px; font-weight: 600; fill: #b45b28; }
+      .edge-label-slate { font-size: 10.2px; font-weight: 600; fill: #475569; }
+      .legend-text { font-size: 10.8px; font-weight: 500; fill: #475569; }
+      .metric-label { font-size: 10px; font-weight: 600; fill: #475569; }
+    </style>
+    <filter id="soft-shadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrow-forest" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2f4738"/>
+    </marker>
+    <marker id="arrow-warm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d37942"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#b43c35"/>
+    </marker>
+  </defs>
+
+  <!-- Sunlit-paper canvas -->
+  <rect x="0" y="0" width="1160" height="720" fill="#fafaf8"/>
+  <rect x="1" y="1" width="1158" height="718" fill="none" stroke="#e2e7e0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="font-ui title">Time-Bounded Promo Acquisition &amp; Isolated Dual-Brand B2B / B2C CRM Loop</text>
+  <text x="32" y="59" class="font-ui subtitle">Consumer promo unlocks and enterprise /api/contact leads share deterministic idempotency while staying strictly partitioned by project_id.</text>
+
+  <rect x="28" y="78" width="1084" height="172" rx="12" fill="#fdfdfb" stroke="#e4cbb8" stroke-width="1.4"/>
+  <text x="46" y="101" class="font-ui lane-label-warm">Track 1 (B2C) · studio.spartina.tech Time-Bounded Promo Code Acquisition Loop</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="46" y="114" width="310" height="120" rx="10" fill="#ffffff" stroke="#d37942" stroke-width="1.5"/>
+  </g>
+  <rect x="58" y="125" width="30" height="20" rx="5" fill="#d37942"/>
+  <text x="73.0" y="138.5" text-anchor="middle" class="font-mono badge-num">C1</text>
+  <text x="97" y="139.5" class="font-ui card-title">Free Interactive Preview</text>
+  <text x="60" y="163" class="font-ui card-body">• Visitor tries AI Atelier / 3D case mockup</text>
+  <text x="60" y="181.5" class="font-ui card-body">• Rate-limited anonymous session cookie</text>
+  <text x="60" y="200.0" class="font-ui card-body">• Clean preview drives intent cleanly</text>
+  <text x="60" y="222" class="font-mono card-meta-warm">Zero client-side trust for HD exports</text>
+  <line x1="356" y1="174" x2="406" y2="174" stroke="#d37942" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arrow-warm)"/>
+  <text x="381" y="164" text-anchor="middle" class="font-mono edge-label-warm">Claim</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="410" y="114" width="314" height="120" rx="10" fill="#ffffff" stroke="#d37942" stroke-width="1.5"/>
+  </g>
+  <rect x="422" y="125" width="30" height="20" rx="5" fill="#d37942"/>
+  <text x="437.0" y="138.5" text-anchor="middle" class="font-mono badge-num">C2</text>
+  <text x="461" y="139.5" class="font-ui card-title">24h Promo Code Redemption</text>
+  <text x="424" y="163" class="font-ui card-body">• Server validates code TTL + remaining_uses</text>
+  <text x="424" y="181.5" class="font-ui card-body">• Atomic decrement blocks race double-claim</text>
+  <text x="424" y="200.0" class="font-ui card-body">• Issues signed x-spartina-entitlement token</text>
+  <text x="424" y="222" class="font-mono card-meta-warm">Bounded cost cap per campaign code</text>
+  <line x1="724" y1="174" x2="774" y2="174" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <text x="749" y="164" text-anchor="middle" class="font-mono edge-label">Unlock</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="778" y="114" width="316" height="120" rx="10" fill="#ffffff" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="790" y="125" width="30" height="20" rx="5" fill="#2f4738"/>
+  <text x="805.0" y="138.5" text-anchor="middle" class="font-mono badge-num">C3</text>
+  <text x="829" y="139.5" class="font-ui card-title">Scoped HD Export &amp; Conversion</text>
+  <text x="792" y="163" class="font-ui card-body">• Token unlocks exact hdExportsGranted quota</text>
+  <text x="792" y="181.5" class="font-ui card-body">• Records attribution (utm_source + market)</text>
+  <text x="792" y="200.0" class="font-ui card-body">• Upsells Club pass or physical custom case</text>
+  <text x="792" y="222" class="font-mono card-meta">project_id = &#x27;spartina_studio&#x27;</text>
+  <rect x="28" y="274" width="1084" height="172" rx="12" fill="#fdfdfb" stroke="#d5dfd5" stroke-width="1.4"/>
+  <text x="46" y="297" class="font-ui lane-label">Track 2 (B2B) · www.spartina.tech Enterprise Inquiry &amp; Idempotent Intake</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="46" y="310" width="310" height="120" rx="10" fill="#ffffff" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="58" y="321" width="30" height="20" rx="5" fill="#2f4738"/>
+  <text x="73.0" y="334.5" text-anchor="middle" class="font-mono badge-num">B1</text>
+  <text x="97" y="335.5" class="font-ui card-title">Intent-Aware Contact Form</text>
+  <text x="60" y="359" class="font-ui card-body">• Carries ?service= &amp; ?article= context</text>
+  <text x="60" y="377.5" class="font-ui card-body">• Inert before hydration; honeypot + rate limit</text>
+  <text x="60" y="396.0" class="font-ui card-body">• Static export degrades to mailto draft safely</text>
+  <text x="60" y="418" class="font-mono card-meta">Zero PII serialized into URL query</text>
+  <line x1="356" y1="370" x2="406" y2="370" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <text x="381" y="360" text-anchor="middle" class="font-mono edge-label">POST</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="410" y="310" width="314" height="120" rx="10" fill="#ffffff" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="422" y="321" width="30" height="20" rx="5" fill="#2f4738"/>
+  <text x="437.0" y="334.5" text-anchor="middle" class="font-mono badge-num">B2</text>
+  <text x="461" y="335.5" class="font-ui card-title">/api/contact Parallel Dispatch</text>
+  <text x="424" y="359" class="font-ui card-body">• Validates schema, email &amp; explicit consent</text>
+  <text x="424" y="377.5" class="font-ui card-body">• Computes idempotencyKey = contact:v1:&lt;sha&gt;</text>
+  <text x="424" y="396.0" class="font-ui card-body">• Calls SMTPS notify + CRM intake in parallel</text>
+  <text x="424" y="418" class="font-mono card-meta">Never acknowledges unconfirmed drops</text>
+  <line x1="724" y1="370" x2="774" y2="370" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <text x="749" y="360" text-anchor="middle" class="font-mono edge-label">Receipt</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="778" y="310" width="316" height="120" rx="10" fill="#ffffff" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="790" y="321" width="30" height="20" rx="5" fill="#2f4738"/>
+  <text x="805.0" y="334.5" text-anchor="middle" class="font-mono badge-num">B3</text>
+  <text x="829" y="335.5" class="font-ui card-title">Strict Receipt Reconciliation</text>
+  <text x="792" y="359" class="font-ui card-body">• Verifies ok &amp;&amp; persisted &amp;&amp; dedupeKey match</text>
+  <text x="792" y="377.5" class="font-ui card-body">• 200 SENT (mail ok) vs 202 CRM_ACCEPTED</text>
+  <text x="792" y="396.0" class="font-ui card-body">• 502/503 if neither channel persisted safely</text>
+  <text x="792" y="418" class="font-mono card-meta">project_id = &#x27;spartina_b2b&#x27;</text>
+  <line x1="567" y1="446" x2="567" y2="496" stroke="#2f4738" stroke-width="1.8" marker-end="url(#arrow-forest)"/>
+  <text x="579" y="476" class="font-mono edge-label">B2B Intake Receipt -> Isolated Partition</text>
+  <rect x="28" y="500" width="1084" height="174" rx="12" fill="#fdfdfb" stroke="#d5dfd5" stroke-width="1.4"/>
+  <text x="46" y="523" class="font-ui lane-label">Lane C · Partitioned Dual-Brand CRM Ledger &amp; Human-Gated Follow-Up</text>
+  <path d="M 1094 174 L 1138 174 L 1138 596 L 1096 596" fill="none" stroke="#d37942" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrow-warm)"/>
+  <g filter="url(#soft-shadow)">
+    <rect x="46" y="536" width="344" height="122" rx="10" fill="#f2f7f3" stroke="#2f4738" stroke-width="1.5"/>
+  </g>
+  <rect x="58" y="547" width="40" height="20" rx="5" fill="#2f4738"/>
+  <text x="78.0" y="560.5" text-anchor="middle" class="font-mono badge-num">ISO</text>
+  <text x="107" y="561.5" class="font-ui card-title">Namespace-Partitioned Storage</text>
+  <text x="60" y="585" class="font-ui card-body">• Hard project_id split: spartina_b2b vs studio</text>
+  <text x="60" y="603.5" class="font-ui card-body">• Separate dedupe keys, SLAs &amp; owner queues</text>
+  <text x="60" y="622.0" class="font-ui card-body">• Zero cross-brand email list mixing or leakage</text>
+  <text x="60" y="646" class="font-mono card-meta">Strict tenant &amp; brand isolation</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="412" y="536" width="332" height="122" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  </g>
+  <rect x="424" y="547" width="40" height="20" rx="5" fill="#475569"/>
+  <text x="444.0" y="560.5" text-anchor="middle" class="font-mono badge-num">ACK</text>
+  <text x="473" y="561.5" class="font-ui card-title">Auditable Status Matrix</text>
+  <text x="426" y="585" class="font-ui card-body">• Mail ok + CRM ok -&gt; 200 SENT</text>
+  <text x="426" y="603.5" class="font-ui card-body">• Mail down + CRM persisted -&gt; 202 ACCEPTED</text>
+  <text x="426" y="622.0" class="font-ui card-body">• Unconfirmed / dryRun -&gt; REJECTED (retry)</text>
+  <text x="426" y="646" class="font-mono card-meta">Honest user feedback on partial outage</text>
+  <g filter="url(#soft-shadow)">
+    <rect x="766" y="536" width="326" height="122" rx="10" fill="#ffffff" stroke="#d37942" stroke-width="1.5"/>
+  </g>
+  <rect x="778" y="547" width="40" height="20" rx="5" fill="#d37942"/>
+  <text x="798.0" y="560.5" text-anchor="middle" class="font-mono badge-num">OPS</text>
+  <text x="827" y="561.5" class="font-ui card-title">Approval-Gated Outreach Bridge</text>
+  <text x="780" y="585" class="font-ui card-body">• B2B follow-ups draft-first via Email MCP</text>
+  <text x="780" y="603.5" class="font-ui card-body">• B2C receipts stay strictly transactional</text>
+  <text x="780" y="622.0" class="font-ui card-body">• Full audit trail from campaign click to lead</text>
+  <text x="780" y="646" class="font-mono card-meta-warm">Zero unsolicited automated cold blasts</text>
+
+  <!-- Footer legend -->
+  <line x1="34" y1="696" x2="66" y2="696" stroke="#2f4738" stroke-width="2" marker-end="url(#arrow-forest)"/>
+  <text x="76" y="700" class="font-ui legend-text">Enterprise B2B idempotent CRM flow</text>
+
+  <line x1="395" y1="696" x2="427" y2="696" stroke="#d37942" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrow-warm)"/>
+  <text x="437" y="700" class="font-ui legend-text">Consumer 24h promo entitlement flow</text>
+
+  <text x="1128" y="700" text-anchor="end" class="font-mono legend-text">Spartina Engineering · Growth &amp; Dual-Brand CRM</text>
+</svg>
