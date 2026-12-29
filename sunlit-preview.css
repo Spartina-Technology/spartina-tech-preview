@@ -33,7 +33,7 @@ header>div>a:has(.truncate){flex-shrink:1}
 /* Let the available space beside the actions decide when to use just the logo.
    The link keeps its localized accessible name in both layouts. */
 @media(max-width:480px){
-  .sunlit-header-link{display:inline-flex;min-height:36px;padding-inline:.4rem;font-size:11px;gap:.15rem}
+  .sunlit-header-link{display:inline-flex;min-height:44px;padding-inline:.4rem;font-size:12px;gap:.15rem}
   header>div>a:has(>.truncate){flex:1 1 44px;gap:4px;container:preview-brand / inline-size}
   header>div>a img{width:21px;height:21px}
   header>div>a .truncate{font-size:.77rem;white-space:normal;line-height:1.1;overflow:hidden}
@@ -59,12 +59,25 @@ header>div>a:has(.truncate){flex-shrink:1}
   footer .sunlit-footer-links{justify-content:flex-start}
 }
 
-#advisor-portfolio{scroll-margin-block-start:35vh;min-height:44px;align-items:center}
-#advisor-portfolio:target{outline:3px solid #243e9c;outline-offset:4px}
+#advisor-portfolio{scroll-margin-block-start:clamp(85px,23vh,220px);border-radius:.6rem}
+#advisor-portfolio a{min-height:44px;align-items:center}
+#advisor-portfolio:target h3{color:var(--blue,#243e9c)}
+#advisor-portfolio:target{outline:2px solid #243e9c;outline-offset:.65rem}
 @media(min-width:1280px){
   header[data-site-header]>div{gap:10px;padding-inline:24px}
   header[data-site-header]>div>nav{gap:6px}
 }
 @media(max-width:639px){
   main div:has(>div.h-64>picture>img[src*="/images/team/"]){align-self:center;max-width:100%}
+}
+
+.sunlit-footer-links .sunlit-backlink{min-height:44px}
+#advisor-portfolio:target,#advisor-portfolio:focus-visible{outline-color:var(--blue,#243e9c)}
+#advisor-portfolio:focus-visible{outline-style:solid;outline-width:3px;outline-offset:4px}
+@media(max-width:640px){
+  .paper-variant-btn{min-height:44px;width:44px;height:44px}
+}
+
+@media(max-width:639px){
+  #advisor-portfolio{scroll-margin-block-start:clamp(90px,40vh,350px)}
 }
