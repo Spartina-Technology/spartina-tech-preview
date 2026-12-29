@@ -272,7 +272,7 @@
 - Maturity / Status: Validated internal pipeline / 已验证内部管线 (`prototype`)
 - Summary (EN): Spot-the-difference gameplay assets, controlled image editing and structured level annotation.
 - Summary (ZH): 找不同玩法素材、可控图像编辑与结构化关卡标注。
-- Background (EN): Mini-games and interactive content need paired images and answer metadata that can be imported into level configuration, not just standalone illustrations.
+- Background (EN): Mini-games and interactive content need paired images and answer metadata that import directly into level configuration rather than static illustrations.
 - Challenge (EN): Generated changes must be visually reviewable, answer coordinates must be accurate, and hints/descriptions need a consistent data format.
 - Approach (EN): Connect image generation and local editing with a human-reviewed annotation tool. Export A/B images, coordinates, radii, hints and descriptions as structured level data.
 - Approach (ZH): 将图像生成与局部编辑连接到人工审核的标注工具，导出 A/B 图、坐标、半径、提示与描述等结构化关卡数据。
